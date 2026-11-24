@@ -1577,6 +1577,1407 @@
     "zcu216_v49_16ch_qsfp_f8_fs2400.timing_summary.rpt": "23bebfa43bea0a6c5138d42c676bcd9a75fbc1ca2422e69f633febcd95ad413f",
     "zcu216_v49_16ch_qsfp_f8_fs2400.utilization.rpt": "10c8fd5d2aa5deee1448d23c2c5ea47bb06a4e79384831700376d5f5c4df72a2"
    }
+  },
+  {
+   "name": "zcu216_v49iq_1ch_qsfp_f2_fs2500",
+   "channels": 1,
+   "factor": 2,
+   "fs_msps": 2500.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1250.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 833.333333,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 625.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 500.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 416.666667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 312.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 250.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 208.333333,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 156.25,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 125.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 104.166667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 62.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 1250.0,
+   "wns_ns": 0.029,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_1ch_qsfp_f2_fs2500.bit": "b127ed6787d45e5eb2786f971ea58653584058182a6b1ac41154950391d8d631",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2500.hwh": "c3bac78671aae9277238a7c6a3fcd3f977aef9205cfb4f53fce9c31ba8dde966",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2500.timing_summary.rpt": "b33110d57d087e71362ea55ba9d446d539a5e1c404a1992545011c33605a0c36",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2500.utilization.rpt": "0e7307472dda387e7c69767b600ed758b91ccb3801e8423c599349d48b466418"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_1ch_qsfp_f2_fs2457p6",
+   "channels": 1,
+   "factor": 2,
+   "fs_msps": 2457.6,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1228.8,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 819.2,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 614.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 491.52,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 409.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 307.2,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 245.76,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 204.8,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 153.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 122.88,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 102.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 61.44,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 1228.8,
+   "wns_ns": 0.027,
+   "whs_ns": 0.011,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_1ch_qsfp_f2_fs2457p6.bit": "97bca53b1df9ea67674402beedba4bc523d9ff35f084ebb30d6d89f1cee76d5b",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2457p6.hwh": "daad625349fe653b85aea6797d854a8472d8f525541f1565a77a39436c1ab2b4",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2457p6.timing_summary.rpt": "62053a2549e97f68b068dfd115c963c91216290890d83d76918439c501d4b262",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2457p6.utilization.rpt": "d1f04a4807eb7205da94dade317c6b79172309ac203735624f47758ef92cb614"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_1ch_qsfp_f2_fs2400",
+   "channels": 1,
+   "factor": 2,
+   "fs_msps": 2400.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1200.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 800.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 600.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 480.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 400.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 300.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 240.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 200.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 150.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 120.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 100.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 60.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 1200.0,
+   "wns_ns": 0.051,
+   "whs_ns": 0.006,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_1ch_qsfp_f2_fs2400.bit": "cdeb879b6e9ff2ef0be8223281b5c5c6fa05abdca24dd32089f9d35fb7dec11f",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2400.hwh": "8ecace855b9426830f175c394479f2c1f07db5f08baf8e438410162fac35d3f2",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2400.timing_summary.rpt": "a211e816a5b40ecafad3911e26b334c9b25e092c8b75e02c0eb00e43d06fa1e5",
+    "zcu216_v49iq_1ch_qsfp_f2_fs2400.utilization.rpt": "559bc2518007a68ebdae28987e07782aa38cb10a24d294f0a10ee17948799a98"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_2ch_qsfp_f2_fs2500",
+   "channels": 2,
+   "factor": 2,
+   "fs_msps": 2500.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1250.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 833.333333,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 625.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 500.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 416.666667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 312.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 250.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 208.333333,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 156.25,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 125.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 104.166667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 62.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 1250.0,
+   "wns_ns": 0.01,
+   "whs_ns": 0.005,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_2ch_qsfp_f2_fs2500.bit": "ce7c010000932cf7d3260d8dc9e4069d71aa08a22dd8a2ad188782d1eb06f48a",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2500.hwh": "d8f8a41544817bc37d12993403c0ac8d211cd83304ceb9e4f331f6dec3a90c94",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2500.timing_summary.rpt": "d11372daaa983a1e8337516efe5384f9c4d7b2f813b5e4d225da31e69dee7d2c",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2500.utilization.rpt": "b0ec57bc1046106087f1d649e32bb5137f0360a85e02d3a61e9e55e6cc2697da"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_2ch_qsfp_f2_fs2457p6",
+   "channels": 2,
+   "factor": 2,
+   "fs_msps": 2457.6,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1228.8,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 819.2,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 614.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 491.52,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 409.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 307.2,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 245.76,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 204.8,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 153.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 122.88,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 102.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 61.44,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 1228.8,
+   "wns_ns": 0.038,
+   "whs_ns": 0.008,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_2ch_qsfp_f2_fs2457p6.bit": "bb31b775c728310ddb460544dede3ea7fafecf5283f10a0aa3e9e37f8ceacfc3",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2457p6.hwh": "1cfd2988b22f2318b6ff17ead4ce64f01524436d748341538e6790ce9ce1a220",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2457p6.timing_summary.rpt": "c7ccd4e9a3e8130d46831b82aa7e9aab28bfbe83879573dbde2174aa95925d15",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2457p6.utilization.rpt": "40845d7584954daa5d390cced2256879e860a1f0d52833ae8514061ce05e2e0f"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_2ch_qsfp_f2_fs2400",
+   "channels": 2,
+   "factor": 2,
+   "fs_msps": 2400.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1200.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 800.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 600.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 480.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 400.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 300.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 240.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 200.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 150.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 120.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 100.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    },
+    {
+     "msps": 60.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8",
+      "fc32"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 1200.0,
+   "wns_ns": 0.036,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_2ch_qsfp_f2_fs2400.bit": "06e48f023097105a9e0cc88f6927feba9ca6262c152400ef161f6bc44cb5addb",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2400.hwh": "cb54c48f18d3934f9cdd129c60203514fd3bb8fc0f2c69447f735d7ec7319521",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2400.timing_summary.rpt": "743761de5c0acabcabe50982c5f016e5d0caecdd50cf119ea5e34b8ae7fd05ec",
+    "zcu216_v49iq_2ch_qsfp_f2_fs2400.utilization.rpt": "d95e7ad37a825f0c7f209823c1c2042c58534896377735bc10eb2dc46c9f71f7"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_4ch_qsfp_f2_fs2500",
+   "channels": 4,
+   "factor": 2,
+   "fs_msps": 2500.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1250.0,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 833.333333,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 625.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 500.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 416.666667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 312.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 250.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 208.333333,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 156.25,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 125.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 104.166667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 62.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 625.0,
+   "wns_ns": 0.005,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_4ch_qsfp_f2_fs2500.bit": "b16208eee76774057d59989053e8006a28e3bc6504f3fbf3f0308bea922c261f",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2500.hwh": "f5749a96777da93c39925c27a9eaf9f495d0f605ee4a4350e8a5e947d01dd3cc",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2500.timing_summary.rpt": "50c92daf9d9cc68f842344d82c491f03f416773812c773a75d5b5b37d697484f",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2500.utilization.rpt": "c2a2dfaa6554e5900112acd258e9419549adeea6f67229d8298f56195a2af753"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_4ch_qsfp_f2_fs2457p6",
+   "channels": 4,
+   "factor": 2,
+   "fs_msps": 2457.6,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1228.8,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 819.2,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 614.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 491.52,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 409.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 307.2,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 245.76,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 204.8,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 153.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 122.88,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 102.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 61.44,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 614.4,
+   "wns_ns": 0.009,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_4ch_qsfp_f2_fs2457p6.bit": "277b2523091735c4e58d23f8b9a7be74e837e2cc328732d6605b0bd92beeb67e",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2457p6.hwh": "3bd3963cc2a1690bc3be4d285969bcf4f7b0954e88084f9c02277fd7b5f743c1",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2457p6.timing_summary.rpt": "f64b322f37336a5dffb62015b6bc02320de1e2ee9c3f6c4e9ebc0e3c9ba369c7",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2457p6.utilization.rpt": "f228cfd589c2780116821c5375f99e7514c74334bc1db803bc92be3c19b3ccf4"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_4ch_qsfp_f2_fs2400",
+   "channels": 4,
+   "factor": 2,
+   "fs_msps": 2400.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 1200.0,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 800.0,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 600.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 480.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 400.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 300.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 240.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 200.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 150.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 120.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 100.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 60.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 600.0,
+   "wns_ns": 0.0,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_4ch_qsfp_f2_fs2400.bit": "6f26177aa9725c99d69e5b560e7ead7e698513c63a5db599f4e26b49656ca3db",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2400.hwh": "ba6ed9619a794f4fc64b4c9f72d58e5c7131a683254a0fefa331695d5787c3b9",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2400.timing_summary.rpt": "3e8673d0e8e23deabb6e7d3f7aea03c31549b3e39c62559ba7c373d26e7c3e0f",
+    "zcu216_v49iq_4ch_qsfp_f2_fs2400.utilization.rpt": "abe242572188afb56f55b03582e95ad3d107affc694f00e1e575aea98aa14eec"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_8ch_qsfp_f4_fs2500",
+   "channels": 8,
+   "factor": 4,
+   "fs_msps": 2500.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 625.0,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 500.0,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 416.666667,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 312.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 250.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 208.333333,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 156.25,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 125.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 104.166667,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 62.5,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 312.5,
+   "wns_ns": 0.034,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_8ch_qsfp_f4_fs2500.bit": "c221c8255f6ff087fa21a367a87b8608b140d08ea4f164f73b83bdc1974a69a3",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2500.hwh": "1589098b8d79fc7d8678d06fcdd93157941d568c0e4926641b19ce1e05cf0bd2",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2500.timing_summary.rpt": "6557a87a627c824e81076865ee2fb1aa6b8d2e380f02e9090e54b8bf825e1259",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2500.utilization.rpt": "468441d2ff6eb9161762d8ca6e17cf5111a33c8b3b2e467980cb0493aa5b0482"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_8ch_qsfp_f4_fs2457p6",
+   "channels": 8,
+   "factor": 4,
+   "fs_msps": 2457.6,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 614.4,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 491.52,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 409.6,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 307.2,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 245.76,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 204.8,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 153.6,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 122.88,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 102.4,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 61.44,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 307.2,
+   "wns_ns": 0.006,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_8ch_qsfp_f4_fs2457p6.bit": "1c8d515d85f1a72b8ec0d83198c53dfc9109c1687d9f019d70d1da118ba4ec8c",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2457p6.hwh": "07797627661c6b84d389b8933c240262a4de0124a5d255247dacc6f60628617f",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2457p6.timing_summary.rpt": "83137d0cbf9e4bb3a06e7327ed9e628161f52397ec86685d2d09d9546209e0b2",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2457p6.utilization.rpt": "7e2bff17415755849366093eb40a7e097b85e39638a3c3f1066af4d6d116d056"
+   }
+  },
+  {
+   "name": "zcu216_v49iq_8ch_qsfp_f4_fs2400",
+   "channels": 8,
+   "factor": 4,
+   "fs_msps": 2400.0,
+   "commit": "7f48eab44c401b8aed3ae81c89ffc1758ab3927d",
+   "rates": [
+    {
+     "msps": 600.0,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 480.0,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 400.0,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 300.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 240.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 200.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 150.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 120.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 100.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    },
+    {
+     "msps": 60.0,
+     "formats": [
+      "sc16",
+      "sc12",
+      "sc8"
+     ]
+    }
+   ],
+   "fastest_sc16_msps": 300.0,
+   "wns_ns": 0.024,
+   "whs_ns": 0.01,
+   "mode": "iq",
+   "rx_iq": true,
+   "tx_iq": true,
+   "files": {
+    "zcu216_v49iq_8ch_qsfp_f4_fs2400.bit": "d706b0966863fc5a64ece383a24fed302ae921eddbce4ca32263fbbf14d65ac9",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2400.hwh": "0cfe61885b2a78eb3b051c5b35326828beb70e534a59363aa34d845d3ff72499",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2400.timing_summary.rpt": "b500c5a0cfcb903896bdb27b2e455688c3cdc7366e2d9a30c17b2f9831077533",
+    "zcu216_v49iq_8ch_qsfp_f4_fs2400.utilization.rpt": "ba7b9454b4e8eedddca5ee4ced6312e6b6b2296943b83803ff7f720360ecd318"
+   }
   }
  ]
 }

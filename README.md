@@ -36,6 +36,15 @@ rfsoc/push_bitstreams.sh bitstreams/pynq2.7/zcu216 xilinx@<board-ip>      # ZCU2
 rfsoc/push_bitstreams.sh bitstreams/pynq3.1/rfsoc4x2 xilinx@<board-ip>    # RFSoC 4x2, PYNQ 3.1 image
 ```
 
+Each set holds two kinds of build side by side (uhd-rfsoc `AGENTS.md`,
+Protocol §12): the usual ones, `<board>_v49_<N>ch_qsfp_f<F>_fs<fs>`, where
+every converter takes or makes a real RF signal, and the **I/Q-to-I/Q** ones,
+`<board>_v49iq_<N>ch_qsfp_f<F>_fs<fs>`, for an external analog I/Q front end,
+where a channel is an I/Q pair of converters (ZCU216: 1-8 channels, RX and TX;
+RFSoC 4x2: 1-2 channels, RX only, TX stays real). The daemon serves both; a
+UHD application picks one with the device argument `mode=iq`. A daemon
+from before uhd-rfsoc's I/Q-to-I/Q support ignores the `_v49iq_` files.
+
 Every file of a set is a run-time-rate template: one bitstream per channel
 count and converter rate fs serves that channel count's whole rate ladder
 (uhd-rfsoc `AGENTS.md`, Protocol §8 / §9). Install the whole set so every
@@ -136,9 +145,100 @@ rate is offered.
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 0.028 / 0.009 | `1e8c482` |
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 0.029 / 0.011 | `1e8c482` |
 
+## The I/Q-to-I/Q builds
+
+In the same sets as the builds above (`manifest.json` entries with
+`"mode": "iq"`, `rx_iq` / `tx_iq`). Rates and formats are those of the real
+build of the same N: a channel's stream has the same width.
+
+### PYNQ 2.7, ZCU216, I/Q-to-I/Q, RX and TX (Vivado 2021.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `zcu216_v49iq_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 0.029 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 0.027 / 0.011 | `7f48eab` |
+| `zcu216_v49iq_1ch_qsfp_f2_fs2400` | 1 | 2400 | 1200 (sc16 sc12 sc8 fc32) | 1200 | 0.051 / 0.006 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 0.010 / 0.005 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 0.038 / 0.008 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2400` | 2 | 2400 | 1200 (sc16 sc12 sc8) | 1200 | 0.036 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 0.005 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 0.009 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2400` | 4 | 2400 | 1200 (sc8) | 600 | 0.000 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 0.034 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2457p6` | 8 | 2457.6 | 614.4 (sc8) | 307.2 | 0.006 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2400` | 8 | 2400 | 600 (sc8) | 300 | 0.024 / 0.010 | `7f48eab` |
+
+### PYNQ 2.7, RFSoC 4x2, I/Q-to-I/Q, RX (TX real) (Vivado 2021.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 0.013 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 0.045 / 0.011 | `7f48eab` |
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 0.012 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f4_fs5000` | 2 | 5000 | 1250 (sc16 sc12 sc8) | 1250 | 0.006 / 0.000 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 0.045 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 0.022 / 0.010 | `7f48eab` |
+
+### PYNQ 3.0, ZCU216, I/Q-to-I/Q, RX and TX (Vivado 2022.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `zcu216_v49iq_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 0.020 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 0.033 / 0.009 | `7f48eab` |
+| `zcu216_v49iq_1ch_qsfp_f2_fs2400` | 1 | 2400 | 1200 (sc16 sc12 sc8 fc32) | 1200 | 0.030 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 0.007 / 0.000 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 0.008 / 0.009 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2400` | 2 | 2400 | 1200 (sc16 sc12 sc8) | 1200 | 0.048 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 0.045 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 0.016 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2400` | 4 | 2400 | 1200 (sc8) | 600 | 0.027 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 0.006 / 0.012 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2457p6` | 8 | 2457.6 | 614.4 (sc8) | 307.2 | 0.021 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2400` | 8 | 2400 | 600 (sc8) | 300 | 0.007 / 0.006 | `7f48eab` |
+
+### PYNQ 3.0, RFSoC 4x2, I/Q-to-I/Q, RX (TX real) (Vivado 2022.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 0.009 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 0.037 / 0.012 | `7f48eab` |
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 0.033 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f4_fs5000` | 2 | 5000 | 1250 (sc16 sc12 sc8) | 1250 | 0.048 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 0.014 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 0.059 / 0.010 | `7f48eab` |
+
+### PYNQ 3.1, ZCU216, I/Q-to-I/Q, RX and TX (Vivado 2024.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `zcu216_v49iq_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 0.001 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 0.016 / 0.012 | `7f48eab` |
+| `zcu216_v49iq_1ch_qsfp_f2_fs2400` | 1 | 2400 | 1200 (sc16 sc12 sc8 fc32) | 1200 | 0.004 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 0.027 / 0.011 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 0.046 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_2ch_qsfp_f2_fs2400` | 2 | 2400 | 1200 (sc16 sc12 sc8) | 1200 | 0.003 / 0.002 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 0.005 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 0.006 / 0.011 | `7f48eab` |
+| `zcu216_v49iq_4ch_qsfp_f2_fs2400` | 4 | 2400 | 1200 (sc8) | 600 | 0.039 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 0.031 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2457p6` | 8 | 2457.6 | 614.4 (sc8) | 307.2 | 0.048 / 0.010 | `7f48eab` |
+| `zcu216_v49iq_8ch_qsfp_f4_fs2400` | 8 | 2400 | 600 (sc8) | 300 | 0.019 / 0.010 | `7f48eab` |
+
+### PYNQ 3.1, RFSoC 4x2, I/Q-to-I/Q, RX (TX real) (Vivado 2024.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 0.049 / 0.011 | `7f48eab` |
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 0.034 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 0.014 / 0.011 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f4_fs5000` | 2 | 5000 | 1250 (sc16 sc12 sc8) | 1250 | 0.012 / 0.010 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 0.027 / 0.011 | `7f48eab` |
+| `rfsoc4x2_v49iq_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 0.025 / 0.010 | `7f48eab` |
+
 ## Adding or replacing a set
 
-Build with uhd-rfsoc's flow (`make -C fpga BOARD=<board> [PYNQ=<v>] templates`),
+Build with uhd-rfsoc's flow (`make -C fpga BOARD=<board> [PYNQ=<v>] templates`,
+and `iq-templates` for the I/Q-to-I/Q builds),
 copy `fpga/build/[pynq<v>/]<board>/bitstreams/` here as `pynq<v>/<board>/`
 (only builds that met timing), regenerate `manifest.json` and `SHA256SUMS`,
 commit, and bump the submodule in uhd-rfsoc.
