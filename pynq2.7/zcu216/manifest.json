@@ -8,7 +8,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 2500.0,
-   "commit": "ea02c5bb343f55082a219d021bcf745083fb72a1",
+   "commit": "8aae18035c44d5053aed04d2a7e9522d73937d2a",
    "rates": [
     {
      "msps": 1250.0,
@@ -120,13 +120,13 @@
     }
    ],
    "fastest_sc16_msps": 1250.0,
-   "wns_ns": 0.034,
+   "wns_ns": 0.018,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_1ch_qsfp_f2_fs2500.bit": "8e71ecf83471c26f1c33316ce2bfef30f017dadfe5239b2dd4ee4f5e9fb7c37c",
-    "zcu216_v49_1ch_qsfp_f2_fs2500.hwh": "565302f8e118eee9c447c2ce0a36182e21e708c4fc40ea27cc8146ac300438b8",
-    "zcu216_v49_1ch_qsfp_f2_fs2500.timing_summary.rpt": "c4bdf6888ab539e89b3f931987f009a37bf874563226431cdc05c9bdf92f9778",
-    "zcu216_v49_1ch_qsfp_f2_fs2500.utilization.rpt": "678ab452c82aadeb25f4a1ab88894e3cfd4957e826bcca95038b70d7623c8c16"
+    "zcu216_v49_1ch_qsfp_f2_fs2500.bit": "c7f71c12e8d11d111e2c13e919960b260abd77b80eb6ae3fe84ea8f493e269f1",
+    "zcu216_v49_1ch_qsfp_f2_fs2500.hwh": "f54c6df8892e4b316a59e78f3a94691c1a4957c86f0bd6d40f9d6217411870d2",
+    "zcu216_v49_1ch_qsfp_f2_fs2500.timing_summary.rpt": "6026939e75f90c8faf8ff8b3d8942bb50742cc8636173fcc0d95de1329086712",
+    "zcu216_v49_1ch_qsfp_f2_fs2500.utilization.rpt": "de1547452382acb29e9109707d4b5feb784dc19bf7d846f810efb162131d6814"
    }
   },
   {
@@ -463,7 +463,7 @@
    "channels": 16,
    "factor": 8,
    "fs_msps": 2500.0,
-   "commit": "ea02c5bb343f55082a219d021bcf745083fb72a1",
+   "commit": "8aae18035c44d5053aed04d2a7e9522d73937d2a",
    "rates": [
     {
      "msps": 312.5,
@@ -519,13 +519,13 @@
     }
    ],
    "fastest_sc16_msps": 156.25,
-   "wns_ns": 0.04,
+   "wns_ns": 0.052,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_16ch_qsfp_f8_fs2500.bit": "0733bdfa59411a9d6d7d3b570e28eba74942c5b661c4a9ccd10ec9a681e866cd",
-    "zcu216_v49_16ch_qsfp_f8_fs2500.hwh": "2f8eaaf1dc10b02cf756b10891942b874003f670a15052d00c6cf3bf70c523a1",
-    "zcu216_v49_16ch_qsfp_f8_fs2500.timing_summary.rpt": "d9ed8835f5bbc832af47761dd6486b3a768dd1677931ea270101a14d676f593f",
-    "zcu216_v49_16ch_qsfp_f8_fs2500.utilization.rpt": "450ede36af12f8f3a3f7e93d0d50cda4e96954aa6d7916ed9391fad685e94dad"
+    "zcu216_v49_16ch_qsfp_f8_fs2500.bit": "ec220369040f336f1e82504d5514a08e304181fd805f2970dee62ccfde99957c",
+    "zcu216_v49_16ch_qsfp_f8_fs2500.hwh": "30a2eee3bc435cf2bcf3b48f46cb4983f374176e5ae398851f5850993c13c1f3",
+    "zcu216_v49_16ch_qsfp_f8_fs2500.timing_summary.rpt": "99d20a5f9315a5471ab424f6ab88cb209255251906de0cdd8eab26d50765b0f0",
+    "zcu216_v49_16ch_qsfp_f8_fs2500.utilization.rpt": "4a9b6e5a89bff2cb60b4e6c96cd0ee2557882a3465b2d0d6d202971a9fa04cb2"
    }
   },
   {

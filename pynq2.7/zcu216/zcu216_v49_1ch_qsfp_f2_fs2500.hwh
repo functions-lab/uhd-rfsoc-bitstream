@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Mon Oct 26 11:11:46 2026" VIVADOVERSION="2021.1">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Dec  4 00:12:21 2026" VIVADOVERSION="2021.1">
 
   <SYSTEMINFO ARCH="zynquplusRFSOC" BOARD="xilinx.com:zcu216:part0:2.0" DEVICE="xczu49dr" NAME="zcu216_v49_1ch_qsfp" PACKAGE="ffvf1760" SPEEDGRADE="-2"/>
 
@@ -389,6 +389,11 @@
         <CONNECTION INSTANCE="eth100g_sfp_tx_en" PORT="dout"/>
       </CONNECTIONS>
     </PORT>
+    <PORT DIR="I" LEFT="7" NAME="ttl_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_ttl_in">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="ttl_in"/>
+      </CONNECTIONS>
+    </PORT>
     <PORT CLKFREQUENCY="322265625" DIR="I" NAME="cmac_usr_clk" SIGIS="clk" SIGNAME="External_Ports_cmac_usr_clk">
       <CONNECTIONS>
         <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="tx_clk"/>
@@ -468,6 +473,21 @@
         <CONNECTION INSTANCE="eth100g_cmac_gpio" PORT="gpio2_io_i"/>
         <CONNECTION INSTANCE="eth100g_cmac_aligned" PORT="Din"/>
         <CONNECTION INSTANCE="eth100g_cmac_txen" PORT="Din"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="7" NAME="ttl_out_tri_o" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_out_o">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="ttl_out_o"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="O" LEFT="7" NAME="ttl_out_tri_t" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_out_t">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="ttl_out_t"/>
+      </CONNECTIONS>
+    </PORT>
+    <PORT DIR="I" LEFT="7" NAME="ttl_out_tri_i" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_out_i">
+      <CONNECTIONS>
+        <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="ttl_out_i"/>
       </CONNECTIONS>
     </PORT>
     <PORT DIR="I" LEFT="31" NAME="cmac_refclk_khz" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_cmac_refclk_khz">
@@ -726,6 +746,13 @@
       <PORTMAPS>
         <PORTMAP LOGICAL="V_N" PHYSICAL="vout33_v_n"/>
         <PORTMAP LOGICAL="V_P" PHYSICAL="vout33_v_p"/>
+      </PORTMAPS>
+    </BUSINTERFACE>
+    <BUSINTERFACE BUSNAME="eth100g_udp_streamer_ttl_out" NAME="ttl_out" TYPE="INITIATOR">
+      <PORTMAPS>
+        <PORTMAP LOGICAL="TRI_O" PHYSICAL="ttl_out_tri_o"/>
+        <PORTMAP LOGICAL="TRI_T" PHYSICAL="ttl_out_tri_t"/>
+        <PORTMAP LOGICAL="TRI_I" PHYSICAL="ttl_out_tri_i"/>
       </PORTMAPS>
     </BUSINTERFACE>
     <BUSINTERFACE BUSNAME="eth100g_axis_pkt_arb_m_axis" NAME="cmac_tx" TYPE="INITIATOR">
@@ -6311,6 +6338,7 @@
         <PARAMETER NAME="URAM_RD_LATENCY" VALUE="4"/>
         <PARAMETER NAME="TICK_STEP" VALUE="1"/>
         <PARAMETER NAME="M_WIDTH" VALUE="128"/>
+        <PARAMETER NAME="TTL_EN" VALUE="1"/>
         <PARAMETER NAME="Component_Name" VALUE="zcu216_v49_1ch_qsfp_udp_player_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
         <PARAMETER NAME="C_BASEADDR" VALUE="0x80030000"/>
@@ -6380,6 +6408,26 @@
         <PORT DIR="I" NAME="m_axis_ctl_tready" SIGIS="undef" SIGNAME="eth100g_axis_pkt_arb_s1_axis_tready">
           <CONNECTIONS>
             <CONNECTION INSTANCE="eth100g_axis_pkt_arb" PORT="s1_axis_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="255" NAME="s_axis_ttl_tdata" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_player_s_axis_ttl_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="m_axis_ttl_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="s_axis_ttl_tvalid" SIGIS="undef" SIGNAME="eth100g_udp_player_s_axis_ttl_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="m_axis_ttl_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="s_axis_ttl_tready" SIGIS="undef" SIGNAME="eth100g_udp_player_s_axis_ttl_tready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="m_axis_ttl_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="72" NAME="ttl_cfg" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_cfg">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="ttl_cfg"/>
           </CONNECTIONS>
         </PORT>
         <PORT CLKFREQUENCY="312500000" DIR="I" NAME="adc_clk" SIGIS="clk" SIGNAME="MTS_block_MTS_clk_wiz_clk_out1">
@@ -6611,6 +6659,26 @@
             <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_rx_tvalid"/>
           </PORTMAPS>
         </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="eth100g_udp_streamer_m_axis_ttl" NAME="s_axis_ttl" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="32"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="322265625"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="CLK_DOMAIN" VALUE="zcu216_v49_1ch_qsfp_cmac_usr_clk"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="s_axis_ttl_tdata"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="s_axis_ttl_tvalid"/>
+            <PORTMAP LOGICAL="TREADY" PHYSICAL="s_axis_ttl_tready"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
         <BUSINTERFACE BUSNAME="axi_interconnect_pl_M05_AXI" DATAWIDTH="32" NAME="s_axi" TYPE="SLAVE" VLNV="xilinx.com:interface:aximm:1.0">
           <PARAMETER NAME="DATA_WIDTH" VALUE="32"/>
           <PARAMETER NAME="PROTOCOL" VALUE="AXI4LITE"/>
@@ -6676,6 +6744,9 @@
         <PARAMETER NAME="DATA_FIFO_DEPTH" VALUE="1024"/>
         <PARAMETER NAME="TICK_STEP" VALUE="1"/>
         <PARAMETER NAME="S_WIDTH" VALUE="128"/>
+        <PARAMETER NAME="TTL_N" VALUE="8"/>
+        <PARAMETER NAME="TTL_OUT_N" VALUE="8"/>
+        <PARAMETER NAME="TTL_OUT_DEPTH" VALUE="512"/>
         <PARAMETER NAME="Component_Name" VALUE="zcu216_v49_1ch_qsfp_udp_streamer_0"/>
         <PARAMETER NAME="EDK_IPTYPE" VALUE="PERIPHERAL"/>
         <PARAMETER NAME="C_BASEADDR" VALUE="0x80020000"/>
@@ -6719,6 +6790,26 @@
             <CONNECTION INSTANCE="eth100g_udp_player" PORT="adc_time"/>
           </CONNECTIONS>
         </PORT>
+        <PORT DIR="I" LEFT="7" NAME="ttl_in" RIGHT="0" SIGIS="undef" SIGNAME="External_Ports_ttl_in">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="External_Ports" PORT="ttl_in"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="7" NAME="ttl_out_o" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_out_o">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="zcu216_v49_1ch_qsfp_imp" PORT="ttl_out_tri_o"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="7" NAME="ttl_out_t" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_out_t">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="zcu216_v49_1ch_qsfp_imp" PORT="ttl_out_tri_t"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" LEFT="7" NAME="ttl_out_i" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_out_i">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="zcu216_v49_1ch_qsfp_imp" PORT="ttl_out_tri_i"/>
+          </CONNECTIONS>
+        </PORT>
         <PORT CLKFREQUENCY="322265625" DIR="I" NAME="tx_clk" SIGIS="clk" SIGNAME="External_Ports_cmac_usr_clk">
           <CONNECTIONS>
             <CONNECTION INSTANCE="External_Ports" PORT="cmac_usr_clk"/>
@@ -6757,6 +6848,26 @@
         <PORT DIR="I" NAME="m_axis_tready" SIGIS="undef" SIGNAME="eth100g_axis_pkt_arb_s0_axis_tready">
           <CONNECTIONS>
             <CONNECTION INSTANCE="eth100g_axis_pkt_arb" PORT="s0_axis_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="255" NAME="m_axis_ttl_tdata" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_player_s_axis_ttl_tdata">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_player" PORT="s_axis_ttl_tdata"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" NAME="m_axis_ttl_tvalid" SIGIS="undef" SIGNAME="eth100g_udp_player_s_axis_ttl_tvalid">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_player" PORT="s_axis_ttl_tvalid"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="I" NAME="m_axis_ttl_tready" SIGIS="undef" SIGNAME="eth100g_udp_player_s_axis_ttl_tready">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_player" PORT="s_axis_ttl_tready"/>
+          </CONNECTIONS>
+        </PORT>
+        <PORT DIR="O" LEFT="72" NAME="ttl_cfg" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_ttl_cfg">
+          <CONNECTIONS>
+            <CONNECTION INSTANCE="eth100g_udp_player" PORT="ttl_cfg"/>
           </CONNECTIONS>
         </PORT>
         <PORT DIR="I" NAME="cmac_rx_aligned" SIGIS="undef" SIGNAME="eth100g_cmac_aligned_Dout">
@@ -6919,6 +7030,26 @@
             <PORTMAP LOGICAL="TREADY" PHYSICAL="m_axis_adc_tready"/>
           </PORTMAPS>
         </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="eth100g_udp_streamer_m_axis_ttl" NAME="m_axis_ttl" TYPE="INITIATOR" VLNV="xilinx.com:interface:axis:1.0">
+          <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="32"/>
+          <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TID_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="TUSER_WIDTH" VALUE="0"/>
+          <PARAMETER NAME="HAS_TREADY" VALUE="1"/>
+          <PARAMETER NAME="HAS_TSTRB" VALUE="0"/>
+          <PARAMETER NAME="HAS_TKEEP" VALUE="0"/>
+          <PARAMETER NAME="HAS_TLAST" VALUE="0"/>
+          <PARAMETER NAME="FREQ_HZ" VALUE="322265625"/>
+          <PARAMETER NAME="PHASE" VALUE="0.0"/>
+          <PARAMETER NAME="CLK_DOMAIN" VALUE="zcu216_v49_1ch_qsfp_cmac_usr_clk"/>
+          <PARAMETER NAME="LAYERED_METADATA" VALUE="undef"/>
+          <PARAMETER NAME="INSERT_VIP" VALUE="0"/>
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TDATA" PHYSICAL="m_axis_ttl_tdata"/>
+            <PORTMAP LOGICAL="TVALID" PHYSICAL="m_axis_ttl_tvalid"/>
+            <PORTMAP LOGICAL="TREADY" PHYSICAL="m_axis_ttl_tready"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
         <BUSINTERFACE BUSNAME="rfdc_axis_register_slice_0_M_AXIS" NAME="s_axis" TYPE="TARGET" VLNV="xilinx.com:interface:axis:1.0">
           <PARAMETER NAME="TDATA_NUM_BYTES" VALUE="16"/>
           <PARAMETER NAME="TDEST_WIDTH" VALUE="0"/>
@@ -6991,6 +7122,13 @@
             <PORTMAP LOGICAL="RRESP" PHYSICAL="s_axi_rresp"/>
             <PORTMAP LOGICAL="RVALID" PHYSICAL="s_axi_rvalid"/>
             <PORTMAP LOGICAL="RREADY" PHYSICAL="s_axi_rready"/>
+          </PORTMAPS>
+        </BUSINTERFACE>
+        <BUSINTERFACE BUSNAME="eth100g_udp_streamer_ttl_out" NAME="ttl_out" TYPE="INITIATOR" VLNV="xilinx.com:interface:gpio:1.0">
+          <PORTMAPS>
+            <PORTMAP LOGICAL="TRI_O" PHYSICAL="ttl_out_o"/>
+            <PORTMAP LOGICAL="TRI_T" PHYSICAL="ttl_out_t"/>
+            <PORTMAP LOGICAL="TRI_I" PHYSICAL="ttl_out_i"/>
           </PORTMAPS>
         </BUSINTERFACE>
       </BUSINTERFACES>

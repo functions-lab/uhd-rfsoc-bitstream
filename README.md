@@ -47,11 +47,11 @@ rate is offered.
 
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|
-| `zcu216_v49_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 0.034 / 0.010 | `ea02c5b` |
+| `zcu216_v49_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 0.018 / 0.010 | `8aae180` |
 | `zcu216_v49_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 0.002 / 0.003 | `ea02c5b` |
 | `zcu216_v49_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 0.048 / 0.006 | `ea02c5b` |
 | `zcu216_v49_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 0.018 / 0.010 | `ea02c5b` |
-| `zcu216_v49_16ch_qsfp_f8_fs2500` | 16 | 2500 | 312.5 (sc8) | 156.25 | 0.040 / 0.010 | `ea02c5b` |
+| `zcu216_v49_16ch_qsfp_f8_fs2500` | 16 | 2500 | 312.5 (sc8) | 156.25 | 0.052 / 0.010 | `8aae180` |
 | `zcu216_v49_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 0.037 / 0.010 | `ea02c5b` |
 | `zcu216_v49_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 0.028 / 0.011 | `ea02c5b` |
 | `zcu216_v49_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 0.010 / 0.010 | `ea02c5b` |
@@ -135,6 +135,15 @@ rate is offered.
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 0.017 / 0.010 | `1e8c482` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 0.028 / 0.009 | `1e8c482` |
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 0.029 / 0.011 | `1e8c482` |
+
+## The `feat-ext-ttl` branch
+
+On this branch two builds of `pynq2.7/zcu216/` are replaced:
+`zcu216_v49_1ch_qsfp_f2_fs2500` and `zcu216_v49_16ch_qsfp_f8_fs2500`, built
+from uhd-rfsoc commit `8aae180` (branch `feat-ext-ttl`, Vivado 2021.1). They add
+eight time-stamped TTL event inputs on PMOD0 and eight timed TTL outputs on
+PMOD1. Rates and wire formats are those of the `main` builds, and every
+other file is as on `main`.
 
 ## Adding or replacing a set
 
