@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Tue Nov 17 09:34:31 2026" VIVADOVERSION="2024.1">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Fri Dec  4 09:11:05 2026" VIVADOVERSION="2024.1">
 
   <SYSTEMINFO ARCH="zynquplusRFSOC" BOARD="xilinx.com:zcu111:part0:1.4" DEVICE="xczu28dr" NAME="zcu111_v49_1ch_qsfp" PACKAGE="ffvg1517" SPEEDGRADE="-2"/>
 
@@ -6170,6 +6170,7 @@
             <CONNECTION INSTANCE="MTS_block_MTS_clk_wiz" PORT="clk_out1"/>
           </CONNECTIONS>
         </PORT>
+        <PORT DIR="I" NAME="adc_tick" SIGIS="undef"/>
         <PORT DIR="I" LEFT="63" NAME="adc_time" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_adc_time">
           <CONNECTIONS>
             <CONNECTION INSTANCE="eth100g_udp_streamer" PORT="adc_time"/>
@@ -6535,6 +6536,7 @@
             <CONNECTION INSTANCE="MTS_block_MTS_clk_wiz" PORT="clk_out1"/>
           </CONNECTIONS>
         </PORT>
+        <PORT DIR="O" NAME="adc_tick" SIGIS="undef"/>
         <PORT DIR="O" LEFT="63" NAME="adc_time" RIGHT="0" SIGIS="undef" SIGNAME="eth100g_udp_streamer_adc_time">
           <CONNECTIONS>
             <CONNECTION INSTANCE="eth100g_udp_player" PORT="adc_time"/>

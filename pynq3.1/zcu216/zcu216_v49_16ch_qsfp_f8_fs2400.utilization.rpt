@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (lin64) Build 5076996 Wed May 22 18:36:09 MDT 2024
-| Date         : Thu Nov 19 16:49:24 2026
-| Host         : wei-duke-wsp5 running 64-bit Ubuntu 24.04.5 LTS
+| Date         : Fri Dec  4 02:33:05 2026
+| Host         : dell-p5860 running 64-bit Ubuntu 22.04.5 LTS
 | Command      : report_utilization -file ./zcu216_v49_16ch_qsfp_f8_fs2400_proj/utilization.rpt
 | Design       : zcu216_v49_16ch_qsfp_top
 | Device       : xczu49dr-ffvf1760-2-e
@@ -33,13 +33,13 @@ Table of Contents
 +----------------------------+--------+-------+------------+-----------+-------+
 |          Site Type         |  Used  | Fixed | Prohibited | Available | Util% |
 +----------------------------+--------+-------+------------+-----------+-------+
-| CLB LUTs                   |  87621 |     0 |          0 |    425280 | 20.60 |
-|   LUT as Logic             |  61137 |     0 |          0 |    425280 | 14.38 |
-|   LUT as Memory            |  26484 |     0 |          0 |    213600 | 12.40 |
-|     LUT as Distributed RAM |   6266 |     0 |            |           |       |
-|     LUT as Shift Register  |  20218 |     0 |            |           |       |
-| CLB Registers              | 215767 |     0 |          0 |    850560 | 25.37 |
-|   Register as Flip Flop    | 215767 |     0 |          0 |    850560 | 25.37 |
+| CLB LUTs                   |  88020 |     0 |          0 |    425280 | 20.70 |
+|   LUT as Logic             |  61273 |     0 |          0 |    425280 | 14.41 |
+|   LUT as Memory            |  26747 |     0 |          0 |    213600 | 12.52 |
+|     LUT as Distributed RAM |   6562 |     0 |            |           |       |
+|     LUT as Shift Register  |  20185 |     0 |            |           |       |
+| CLB Registers              | 215756 |     0 |          0 |    850560 | 25.37 |
+|   Register as Flip Flop    | 215756 |     0 |          0 |    850560 | 25.37 |
 |   Register as Latch        |      0 |     0 |          0 |    850560 |  0.00 |
 | CARRY8                     |   2295 |     0 |          0 |     53160 |  4.32 |
 | F7 Muxes                   |    472 |     0 |          0 |    212640 |  0.22 |
@@ -63,8 +63,8 @@ Table of Contents
 | 0      |          Yes |           - |            - |
 | 125    |          Yes |           - |          Set |
 | 709    |          Yes |           - |        Reset |
-| 7594   |          Yes |         Set |            - |
-| 207339 |          Yes |       Reset |            - |
+| 7580   |          Yes |         Set |            - |
+| 207342 |          Yes |       Reset |            - |
 +--------+--------------+-------------+--------------+
 
 
@@ -74,28 +74,28 @@ Table of Contents
 +--------------------------------------------+--------+-------+------------+-----------+-------+
 |                  Site Type                 |  Used  | Fixed | Prohibited | Available | Util% |
 +--------------------------------------------+--------+-------+------------+-----------+-------+
-| CLB                                        |  25368 |     0 |          0 |     53160 | 47.72 |
-|   CLBL                                     |  12408 |     0 |            |           |       |
-|   CLBM                                     |  12960 |     0 |            |           |       |
-| LUT as Logic                               |  61137 |     0 |          0 |    425280 | 14.38 |
-|   using O5 output only                     |   1120 |       |            |           |       |
-|   using O6 output only                     |  29641 |       |            |           |       |
-|   using O5 and O6                          |  30376 |       |            |           |       |
-| LUT as Memory                              |  26484 |     0 |          0 |    213600 | 12.40 |
-|   LUT as Distributed RAM                   |   6266 |     0 |            |           |       |
+| CLB                                        |  25972 |     0 |          0 |     53160 | 48.86 |
+|   CLBL                                     |  12651 |     0 |            |           |       |
+|   CLBM                                     |  13321 |     0 |            |           |       |
+| LUT as Logic                               |  61273 |     0 |          0 |    425280 | 14.41 |
+|   using O5 output only                     |   1092 |       |            |           |       |
+|   using O6 output only                     |  28949 |       |            |           |       |
+|   using O5 and O6                          |  31232 |       |            |           |       |
+| LUT as Memory                              |  26747 |     0 |          0 |    213600 | 12.52 |
+|   LUT as Distributed RAM                   |   6562 |     0 |            |           |       |
 |     using O5 output only                   |      0 |       |            |           |       |
 |     using O6 output only                   |   5860 |       |            |           |       |
-|     using O5 and O6                        |    406 |       |            |           |       |
-|   LUT as Shift Register                    |  20218 |     0 |            |           |       |
+|     using O5 and O6                        |    702 |       |            |           |       |
+|   LUT as Shift Register                    |  20185 |     0 |            |           |       |
 |     using O5 output only                   |      0 |       |            |           |       |
-|     using O6 output only                   |   6320 |       |            |           |       |
-|     using O5 and O6                        |  13898 |       |            |           |       |
-| CLB Registers                              | 215767 |     0 |          0 |    850560 | 25.37 |
-|   Register driven from within the CLB      |  89949 |       |            |           |       |
-|   Register driven from outside the CLB     | 125818 |       |            |           |       |
-|     LUT in front of the register is unused | 109499 |       |            |           |       |
-|     LUT in front of the register is used   |  16319 |       |            |           |       |
-| Unique Control Sets                        |   5221 |       |          0 |    106320 |  4.91 |
+|     using O6 output only                   |   6254 |       |            |           |       |
+|     using O5 and O6                        |  13931 |       |            |           |       |
+| CLB Registers                              | 215756 |     0 |          0 |    850560 | 25.37 |
+|   Register driven from within the CLB      |  90135 |       |            |           |       |
+|   Register driven from outside the CLB     | 125621 |       |            |           |       |
+|     LUT in front of the register is unused | 109783 |       |            |           |       |
+|     LUT in front of the register is used   |  15838 |       |            |           |       |
+| Unique Control Sets                        |   5087 |       |          0 |    106320 |  4.78 |
 +--------------------------------------------+--------+-------+------------+-----------+-------+
 * * Note: Available Control Sets calculated as Slices * 2, Review the Control Sets Report for more information regarding control sets.
 
@@ -227,24 +227,24 @@ Table of Contents
 +---------------+--------+---------------------+
 |    Ref Name   |  Used  | Functional Category |
 +---------------+--------+---------------------+
-| FDRE          | 207339 |            Register |
+| FDRE          | 207342 |            Register |
 | SRL16E        |  34115 |                 CLB |
-| LUT2          |  27287 |                 CLB |
-| LUT3          |  27208 |                 CLB |
-| LUT6          |  15608 |                 CLB |
-| LUT5          |  10385 |                 CLB |
-| LUT4          |   9517 |                 CLB |
-| FDSE          |   7594 |            Register |
+| LUT2          |  28268 |                 CLB |
+| LUT3          |  28140 |                 CLB |
+| LUT6          |  13118 |                 CLB |
+| LUT5          |  11975 |                 CLB |
+| LUT4          |   9493 |                 CLB |
+| FDSE          |   7580 |            Register |
 | RAMD64E       |   5860 |                 CLB |
 | CARRY8        |   2295 |                 CLB |
-| LUT1          |   1508 |                 CLB |
+| LUT1          |   1511 |                 CLB |
+| RAMD32        |   1228 |                 CLB |
 | DSP48E2       |   1182 |          Arithmetic |
-| RAMD32        |    710 |                 CLB |
 | FDCE          |    709 |            Register |
 | RAMB36E2      |    550 |            BLOCKRAM |
 | MUXF7         |    472 |                 CLB |
+| RAMS32        |    176 |                 CLB |
 | FDPE          |    125 |            Register |
-| RAMS32        |    102 |                 CLB |
 | URAM288       |     64 |            BLOCKRAM |
 | MUXF8         |     51 |                 CLB |
 | OBUF          |     20 |                 I/O |
