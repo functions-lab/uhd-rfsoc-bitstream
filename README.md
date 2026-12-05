@@ -52,11 +52,10 @@ the RFDC rates only.
 
 ## The sets
 
-**ZCU208 and ZCU111: built, not yet tested on a board.** Every build met
-timing and passes uhd-rfsoc's design and daemon checks, but MTS lock, the
-converter clocks and the 100G link are unproven on these two boards
-(uhd-rfsoc `fpga/boards/zcu208/AGENTS.md`, `fpga/boards/zcu111/AGENTS.md`).
-The ZCU208 has sets for PYNQ 3.0 and 3.1 only (no official 2.7 image). The
+**ZCU208: built, not yet tested on a board.** Every build met timing and
+passes uhd-rfsoc's design and daemon checks, but MTS lock, the converter
+clocks and the 100G link are unproven on it (uhd-rfsoc
+`fpga/boards/zcu208/AGENTS.md`). The ZCU111 is tested on a board. The ZCU208 has sets for PYNQ 3.0 and 3.1 only (no official 2.7 image). The
 ZCU111 (Gen1) offers fs 4000 (2000 / 1000 / 500 MS/s per channel) and fs
 3932.16 (1966.08 / 983.04 / 491.52, the 3GPP rates); its 100G link is its
 four SFP28 cages (a QSFP28-to-4xSFP28 breakout cable). Its fs-4000 clock
@@ -89,7 +88,7 @@ Performance_Explore strategy.
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|---|
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.021 / 0.010 | `16c6471` |
-| `rfsoc4x2_v49_2ch_qsfp_f4_fs5000` | 2 | 5000 | 1250 (sc16 sc12 sc8) | 1250 | 1.95 (6) | 0.000 / 0.010 | `16c6471` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.012 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.038 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.003 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.014 / 0.010 | `16c6471` |
@@ -133,7 +132,7 @@ Performance_Explore strategy.
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|---|
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.005 / 0.003 | `16c6471` |
-| `rfsoc4x2_v49_2ch_qsfp_f4_fs5000` | 2 | 5000 | 1250 (sc16 sc12 sc8) | 1250 | 1.95 (6) | 0.004 / 0.010 | `16c6471` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.017 / 0.006 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.038 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.000 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.026 / 0.010 | `16c6471` |
@@ -194,7 +193,7 @@ Performance_Explore strategy.
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|---|
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.049 / 0.011 | `16c6471` |
-| `rfsoc4x2_v49_2ch_qsfp_f4_fs5000` | 2 | 5000 | 1250 (sc16 sc12 sc8) | 1250 | 1.95 (6) | 0.017 / 0.010 | `16c6471` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.053 / 0.006 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.050 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.001 / 0.003 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.030 / 0.010 | `16c6471` |
