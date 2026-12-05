@@ -188,12 +188,25 @@
    }
   },
   {
-   "name": "rfsoc4x2_v49_2ch_qsfp_f4_fs5000",
+   "name": "rfsoc4x2_v49_2ch_qsfp_f2_fs5000",
    "channels": 2,
-   "factor": 4,
+   "factor": 2,
    "fs_msps": 5000.0,
    "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
    "rates": [
+    {
+     "msps": 2500.0,
+     "formats": [
+      "sc8"
+     ]
+    },
+    {
+     "msps": 1666.666667,
+     "formats": [
+      "sc12",
+      "sc8"
+     ]
+    },
     {
      "msps": 1250.0,
      "formats": [
@@ -223,8 +236,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -232,8 +244,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -241,8 +252,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -250,8 +260,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -259,8 +268,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -268,8 +276,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -277,8 +284,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ]
     },
     {
@@ -286,8 +292,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ],
      "depth": 1
     },
@@ -296,8 +301,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ],
      "depth": 2
     },
@@ -306,8 +310,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ],
      "depth": 3
     },
@@ -316,8 +319,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ],
      "depth": 4
     },
@@ -326,8 +328,7 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ],
      "depth": 5
     },
@@ -336,20 +337,19 @@
      "formats": [
       "sc16",
       "sc12",
-      "sc8",
-      "fc32"
+      "sc8"
      ],
      "depth": 6
     }
    ],
    "fastest_sc16_msps": 1250.0,
-   "wns_ns": 0.0,
+   "wns_ns": 0.012,
    "whs_ns": 0.01,
    "files": {
-    "rfsoc4x2_v49_2ch_qsfp_f4_fs5000.bit": "e58986b6263e90369b7020c74095194e6f9c18bcb60059c0d3f99d27d15b020a",
-    "rfsoc4x2_v49_2ch_qsfp_f4_fs5000.hwh": "7b2010e2cfe60fb32e55c7b59efdf440ee583955b387d56f4b7fedc33bf963ea",
-    "rfsoc4x2_v49_2ch_qsfp_f4_fs5000.timing_summary.rpt": "4e4c50a6e5ca80b4f0ea9782cd1c57535fba7c2b7e0fc13b14c591a3c5768dc5",
-    "rfsoc4x2_v49_2ch_qsfp_f4_fs5000.utilization.rpt": "d2d56bcecb6cf36a1900eeb822924b3df7bb2375cb264cd5763d5d213f3f7744"
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.bit": "ab9d26653aafee95f0e62803d6e64f890cbee76fc3627377f36715dc836fc749",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.hwh": "719b660aad8bbf82b176d6ca31cb8fba832bc2394c084aba804509b29b58784b",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.timing_summary.rpt": "b31b5d5e9881ee47064a2ba81503fb8dad4bd8b10c45712ead56a4463d0b8442",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.utilization.rpt": "686c6b2c03634db5c339896da77d31021dafcf3cc6a110c234bd82184195d959"
    }
   },
   {
