@@ -24,7 +24,7 @@ here = uhd-rfsoc `v1.0`); each GitHub release has one zip per set,
 Use the set of the PYNQ image on the board: `/etc/pynq` or `pip show pynq` on
 the board tells the version. Each PYNQ version is built with its own Vivado
 release (uhd-rfsoc `fpga/flow/versions.txt`): 2021.1 for PYNQ 2.7, 2022.1 for
-3.0, 2024.1 for 3.1.
+3.0, 2024.1 for 3.1, 2025.2.1 for 4.0.
 
 ## Install on a board
 
@@ -55,13 +55,20 @@ the RFDC rates only.
 **ZCU208: built, not yet tested on a board.** Every build met timing and
 passes uhd-rfsoc's design and daemon checks, but MTS lock, the converter
 clocks and the 100G link are unproven on it (uhd-rfsoc
-`fpga/boards/zcu208/AGENTS.md`). The ZCU111 is tested on a board. The ZCU208 has sets for PYNQ 3.0 and 3.1 only (no official 2.7 image). The
+`fpga/boards/zcu208/AGENTS.md`). The ZCU111 is tested on a board. The ZCU208 has sets for PYNQ 3.0, 3.1 and 4.0 only (no official 2.7 image). The
 ZCU111 (Gen1) offers fs 4000 (2000 / 1000 / 500 MS/s per channel) and fs
 3932.16 (1966.08 / 983.04 / 491.52, the 3GPP rates); its 100G link is its
 four SFP28 cages (a QSFP28-to-4xSFP28 breakout cable). Its fs-4000 clock
 plan (LMK04208 at a 7.68 MHz PLL2 phase detector, made in TICS Pro) is the
 least proven part; the PYNQ 3.1 1ch fs-4000 build used the
 Performance_Explore strategy.
+
+**PYNQ 4.0: built, not yet tested on any board.** Every build met timing and
+offers the same rates and formats as the PYNQ 3.1 set. Upstream has PYNQ 4.0
+images for the RFSoC 4x2, ZCU208 and ZCU111, none for the ZCU216. Three
+builds missed timing with the strategy in uhd-rfsoc's `builds.txt` and use
+another: ZCU216 2ch fs 2500 and 4ch fs 2457.6 Performance_ExtraTimingOpt,
+ZCU208 2ch fs 4915.2 Performance_Explore.
 
 ### PYNQ 2.7, ZCU216 (Vivado 2021.1)
 
@@ -228,6 +235,67 @@ Performance_Explore strategy.
 | `zcu111_v49_2ch_qsfp_f2_fs3932p16` | 2 | 3932.16 | 1966.08 (sc12 sc8) | 983.04 | 0.026 / 0.011 | `16c6471` |
 | `zcu111_v49_4ch_qsfp_f4_fs3932p16` | 4 | 3932.16 | 983.04 (sc12 sc8) | 491.52 | 0.048 / 0.010 | `16c6471` |
 | `zcu111_v49_8ch_qsfp_f8_fs3932p16` | 8 | 3932.16 | 491.52 (sc12 sc8) | — (sc12 / sc8 only) | 0.000 / 0.011 | `16c6471` |
+
+### PYNQ 4.0, ZCU216 (Vivado 2025.2.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|---|
+| `zcu216_v49_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 1.95 (5) | 0.061 / 0.010 | `ee3b585` |
+| `zcu216_v49_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 1.95 (5) | 0.013 / 0.010 | `ee3b585` |
+| `zcu216_v49_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 1.95 (5) | 0.031 / 0.010 | `97a99de` |
+| `zcu216_v49_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 1.95 (5) | 0.003 / 0.010 | `ee3b585` |
+| `zcu216_v49_16ch_qsfp_f8_fs2500` | 16 | 2500 | 312.5 (sc8) | 156.25 | 1.95 (5) | 0.071 / 0.010 | `97a99de` |
+| `zcu216_v49_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 1.92 (5) | 0.003 / 0.010 | `97a99de` |
+| `zcu216_v49_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 1.92 (5) | 0.011 / 0.010 | `97a99de` |
+| `zcu216_v49_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 1.92 (5) | 0.038 / 0.010 | `ee3b585` |
+| `zcu216_v49_8ch_qsfp_f4_fs2457p6` | 8 | 2457.6 | 614.4 (sc8) | 307.2 | 1.92 (5) | 0.017 / 0.010 | `ee3b585` |
+| `zcu216_v49_16ch_qsfp_f8_fs2457p6` | 16 | 2457.6 | 307.2 (sc8) | 153.6 | 1.92 (5) | 0.044 / 0.010 | `97a99de` |
+| `zcu216_v49_1ch_qsfp_f2_fs2400` | 1 | 2400 | 1200 (sc16 sc12 sc8 fc32) | 1200 | 1.88 (5) | 0.003 / 0.010 | `ee3b585` |
+| `zcu216_v49_2ch_qsfp_f2_fs2400` | 2 | 2400 | 1200 (sc16 sc12 sc8) | 1200 | 1.88 (5) | 0.000 / 0.010 | `97a99de` |
+| `zcu216_v49_4ch_qsfp_f2_fs2400` | 4 | 2400 | 1200 (sc8) | 600 | 1.88 (5) | 0.035 / 0.010 | `97a99de` |
+| `zcu216_v49_8ch_qsfp_f4_fs2400` | 8 | 2400 | 600 (sc8) | 300 | 1.88 (5) | 0.035 / 0.010 | `97a99de` |
+| `zcu216_v49_16ch_qsfp_f8_fs2400` | 16 | 2400 | 300 (sc8) | 150 | 1.88 (5) | 0.060 / 0.010 | `ee3b585` |
+
+### PYNQ 4.0, RFSoC 4x2 (Vivado 2025.2.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|---|
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.038 / 0.007 | `ee3b585` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.009 / 0.010 | `ee3b585` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.029 / 0.010 | `ee3b585` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.021 / 0.010 | `ee3b585` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.046 / 0.010 | `ee3b585` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.047 / 0.007 | `ee3b585` |
+
+### PYNQ 4.0, ZCU208 (Vivado 2025.2.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|---|
+| `zcu208_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.050 / 0.008 | `ee3b585` |
+| `zcu208_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.003 / 0.010 | `ee3b585` |
+| `zcu208_v49_4ch_qsfp_f4_fs5000` | 4 | 5000 | 1250 (sc8) | 625 | 1.95 (6) | 0.023 / 0.010 | `ee3b585` |
+| `zcu208_v49_8ch_qsfp_f8_fs5000` | 8 | 5000 | 625 (sc8) | 312.5 | 1.95 (6) | 0.009 / 0.010 | `ee3b585` |
+| `zcu208_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.016 / 0.010 | `ee3b585` |
+| `zcu208_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.016 / 0.010 | `ee3b585` |
+| `zcu208_v49_4ch_qsfp_f4_fs4915p2` | 4 | 4915.2 | 1228.8 (sc8) | 614.4 | 1.92 (6) | 0.032 / 0.010 | `ee3b585` |
+| `zcu208_v49_8ch_qsfp_f8_fs4915p2` | 8 | 4915.2 | 614.4 (sc8) | 307.2 | 1.92 (6) | 0.017 / 0.010 | `ee3b585` |
+| `zcu208_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.019 / 0.010 | `ee3b585` |
+| `zcu208_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.010 / 0.010 | `ee3b585` |
+| `zcu208_v49_4ch_qsfp_f4_fs4800` | 4 | 4800 | 1200 (sc8) | 600 | 1.88 (6) | 0.015 / 0.010 | `ee3b585` |
+| `zcu208_v49_8ch_qsfp_f8_fs4800` | 8 | 4800 | 600 (sc8) | 300 | 1.88 (6) | 0.057 / 0.010 | `ee3b585` |
+
+### PYNQ 4.0, ZCU111 (Vivado 2025.2.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|
+| `zcu111_v49_1ch_qsfp_f2_fs4000` | 1 | 4000 | 2000 (sc16 sc12 sc8) | 2000 | 0.048 / 0.010 | `ee3b585` |
+| `zcu111_v49_2ch_qsfp_f2_fs4000` | 2 | 4000 | 2000 (sc12 sc8) | 1000 | 0.045 / 0.011 | `ee3b585` |
+| `zcu111_v49_4ch_qsfp_f4_fs4000` | 4 | 4000 | 1000 (sc12 sc8) | 500 | 0.012 / 0.010 | `ee3b585` |
+| `zcu111_v49_8ch_qsfp_f8_fs4000` | 8 | 4000 | 500 (sc12 sc8) | — (sc12 / sc8 only) | 0.038 / 0.012 | `ee3b585` |
+| `zcu111_v49_1ch_qsfp_f2_fs3932p16` | 1 | 3932.16 | 1966.08 (sc16 sc12 sc8) | 1966.08 | 0.029 / 0.010 | `ee3b585` |
+| `zcu111_v49_2ch_qsfp_f2_fs3932p16` | 2 | 3932.16 | 1966.08 (sc12 sc8) | 983.04 | 0.026 / 0.011 | `ee3b585` |
+| `zcu111_v49_4ch_qsfp_f4_fs3932p16` | 4 | 3932.16 | 983.04 (sc12 sc8) | 491.52 | 0.043 / 0.011 | `ee3b585` |
+| `zcu111_v49_8ch_qsfp_f8_fs3932p16` | 8 | 3932.16 | 491.52 (sc12 sc8) | — (sc12 / sc8 only) | 0.059 / 0.010 | `ee3b585` |
 
 ## Adding or replacing a set
 
