@@ -1,6 +1,6 @@
 # uhd-rfsoc-bitstream
 
-Prebuilt FPGA bitstreams for [uhd-rfsoc](https://github.com/WeiCheng14159/uhd-rfsoc)
+Prebuilt FPGA bitstreams for [uhd-rfsoc](https://github.com/functions-lab/uhd-rfsoc)
 (RFSoC boards as UHD devices over 100 GbE), one set per PYNQ image and board.
 uhd-rfsoc carries this repository as its `bitstreams/` submodule.
 
