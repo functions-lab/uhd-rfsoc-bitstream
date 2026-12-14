@@ -8,7 +8,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 4000.0,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 2000.0,
@@ -52,7 +52,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 4000.0,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 2000.0,
@@ -93,7 +93,7 @@
    "channels": 4,
    "factor": 4,
    "fs_msps": 4000.0,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 1000.0,
@@ -126,7 +126,7 @@
    "channels": 8,
    "factor": 8,
    "fs_msps": 4000.0,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 500.0,
@@ -151,7 +151,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 3932.16,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 1966.08,
@@ -195,7 +195,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 3932.16,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 1966.08,
@@ -236,7 +236,7 @@
    "channels": 4,
    "factor": 4,
    "fs_msps": 3932.16,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 983.04,
@@ -269,7 +269,7 @@
    "channels": 8,
    "factor": 8,
    "fs_msps": 3932.16,
-   "commit": "16c647127dd31466051b5df2bcc2f5db3abbff7e",
+   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
    "rates": [
     {
      "msps": 491.52,
