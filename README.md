@@ -55,7 +55,7 @@ the RFDC rates only.
 **ZCU208: built, not yet tested on a board.** Every build met timing and
 passes uhd-rfsoc's design and daemon checks, but MTS lock, the converter
 clocks and the 100G link are unproven on it (uhd-rfsoc
-`fpga/boards/zcu208/AGENTS.md`). The ZCU111 is tested on a board. The ZCU208 has sets for PYNQ 3.0, 3.1 and 4.0 only (no official 2.7 image). The
+`fpga/boards/zcu208/AGENTS.md`). The ZCU111 is tested on a board. The
 ZCU111 (Gen1) offers fs 4000 (2000 / 1000 / 500 MS/s per channel) and fs
 3932.16 (1966.08 / 983.04 / 491.52, the 3GPP rates); its 100G link is its
 four SFP28 cages (a QSFP28-to-4xSFP28 breakout cable). Its fs-4000 clock
@@ -63,7 +63,8 @@ plan (LMK04208 at a 7.68 MHz PLL2 phase detector, made in TICS Pro) is the
 least proven part; the PYNQ 3.1 1ch fs-4000 build used the
 Performance_Explore strategy.
 
-**PYNQ 4.0: built, not yet tested on any board.** Every build met timing and
+**PYNQ 4.0: tested on the ZCU216, RFSoC 4x2 and ZCU111; the ZCU208 not yet
+on a board.** Every build met timing and
 offers the same rates and formats as the PYNQ 3.1 set. Upstream has PYNQ 4.0
 images for the RFSoC 4x2, ZCU208 and ZCU111, none for the ZCU216. Three
 builds missed timing with the strategy in uhd-rfsoc's `builds.txt` and use
@@ -100,6 +101,23 @@ ZCU208 2ch fs 4915.2 Performance_Explore.
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.003 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.014 / 0.010 | `16c6471` |
 | `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.012 / 0.010 | `16c6471` |
+
+### PYNQ 2.7, ZCU208 (Vivado 2021.1)
+
+| build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
+|---|---|---|---|---|---|---|---|
+| `zcu208_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.028 / 0.010 | `7473d64` |
+| `zcu208_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.008 / 0.010 | `7473d64` |
+| `zcu208_v49_4ch_qsfp_f4_fs5000` | 4 | 5000 | 1250 (sc8) | 625 | 1.95 (6) | 0.041 / 0.001 | `7473d64` |
+| `zcu208_v49_8ch_qsfp_f8_fs5000` | 8 | 5000 | 625 (sc8) | 312.5 | 1.95 (6) | 0.040 / 0.010 | `7473d64` |
+| `zcu208_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.012 / 0.007 | `7473d64` |
+| `zcu208_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.039 / 0.010 | `7473d64` |
+| `zcu208_v49_4ch_qsfp_f4_fs4915p2` | 4 | 4915.2 | 1228.8 (sc8) | 614.4 | 1.92 (6) | 0.009 / 0.010 | `7473d64` |
+| `zcu208_v49_8ch_qsfp_f8_fs4915p2` | 8 | 4915.2 | 614.4 (sc8) | 307.2 | 1.92 (6) | 0.044 / 0.010 | `7473d64` |
+| `zcu208_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.030 / 0.010 | `7473d64` |
+| `zcu208_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.002 / 0.009 | `7473d64` |
+| `zcu208_v49_4ch_qsfp_f4_fs4800` | 4 | 4800 | 1200 (sc8) | 600 | 1.88 (6) | 0.019 / 0.010 | `7473d64` |
+| `zcu208_v49_8ch_qsfp_f8_fs4800` | 8 | 4800 | 600 (sc8) | 300 | 1.88 (6) | 0.009 / 0.007 | `7473d64` |
 
 ### PYNQ 2.7, ZCU111 (Vivado 2021.1)
 
