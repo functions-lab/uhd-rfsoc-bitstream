@@ -71,15 +71,6 @@ builds missed timing with the strategy in uhd-rfsoc's `builds.txt` and use
 another: ZCU216 2ch fs 2500 and 4ch fs 2457.6 Performance_ExtraTimingOpt,
 ZCU208 2ch fs 4915.2 Performance_Explore.
 
-**Shared ADC/DAC tile clock** (rows with uhd-rfsoc commit `16e3ff9`): one
-LMX2594 reference (500, 600 or 491.52 MHz) enters one DAC tile and is forwarded
-to every ADC and DAC tile, whose PLLs make fs (PG269 "PLL Reference Clock
-Forwarding"). They need the LMX2594 files of uhd-rfsoc from that commit on: an
-older daemon skips them. Rates and formats are those of the separate-clock
-builds. On a board so far: an earlier build of the RFSoC 4x2 2ch fs 5000
-design only (PYNQ 3.1). The ZCU111 (Gen1) cannot forward the clock and keeps its
-builds.
-
 ### PYNQ 2.7, ZCU216 (Vivado 2021.1)
 
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
@@ -206,32 +197,32 @@ builds.
 
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|---|
-| `zcu216_v49_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 1.95 (5) | 0.022 / 0.010 | `16e3ff9` |
-| `zcu216_v49_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 1.95 (5) | 0.026 / 0.010 | `16e3ff9` |
-| `zcu216_v49_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 1.95 (5) | 0.034 / 0.007 | `16e3ff9` |
-| `zcu216_v49_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 1.95 (5) | 0.039 / 0.010 | `16e3ff9` |
-| `zcu216_v49_16ch_qsfp_f8_fs2500` | 16 | 2500 | 312.5 (sc8) | 156.25 | 1.95 (5) | 0.084 / 0.010 | `16e3ff9` |
-| `zcu216_v49_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 1.92 (5) | 0.009 / 0.011 | `16e3ff9` |
-| `zcu216_v49_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 1.92 (5) | 0.042 / 0.010 | `16e3ff9` |
-| `zcu216_v49_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 1.92 (5) | 0.034 / 0.010 | `16e3ff9` |
-| `zcu216_v49_8ch_qsfp_f4_fs2457p6` | 8 | 2457.6 | 614.4 (sc8) | 307.2 | 1.92 (5) | 0.042 / 0.010 | `16e3ff9` |
-| `zcu216_v49_16ch_qsfp_f8_fs2457p6` | 16 | 2457.6 | 307.2 (sc8) | 153.6 | 1.92 (5) | 0.038 / 0.010 | `16e3ff9` |
-| `zcu216_v49_1ch_qsfp_f2_fs2400` | 1 | 2400 | 1200 (sc16 sc12 sc8 fc32) | 1200 | 1.88 (5) | 0.021 / 0.002 | `16e3ff9` |
-| `zcu216_v49_2ch_qsfp_f2_fs2400` | 2 | 2400 | 1200 (sc16 sc12 sc8) | 1200 | 1.88 (5) | 0.035 / 0.010 | `16e3ff9` |
-| `zcu216_v49_4ch_qsfp_f2_fs2400` | 4 | 2400 | 1200 (sc8) | 600 | 1.88 (5) | 0.038 / 0.010 | `16e3ff9` |
-| `zcu216_v49_8ch_qsfp_f4_fs2400` | 8 | 2400 | 600 (sc8) | 300 | 1.88 (5) | 0.014 / 0.010 | `16e3ff9` |
-| `zcu216_v49_16ch_qsfp_f8_fs2400` | 16 | 2400 | 300 (sc8) | 150 | 1.88 (5) | 0.055 / 0.010 | `16e3ff9` |
+| `zcu216_v49_1ch_qsfp_f2_fs2500` | 1 | 2500 | 1250 (sc16 sc12 sc8 fc32) | 1250 | 1.95 (5) | 0.002 / 0.010 | `167e267` |
+| `zcu216_v49_2ch_qsfp_f2_fs2500` | 2 | 2500 | 1250 (sc16 sc12 sc8) | 1250 | 1.95 (5) | 0.003 / 0.010 | `167e267` |
+| `zcu216_v49_4ch_qsfp_f2_fs2500` | 4 | 2500 | 1250 (sc8) | 625 | 1.95 (5) | 0.024 / 0.010 | `167e267` |
+| `zcu216_v49_8ch_qsfp_f4_fs2500` | 8 | 2500 | 625 (sc8) | 312.5 | 1.95 (5) | 0.044 / 0.007 | `167e267` |
+| `zcu216_v49_16ch_qsfp_f8_fs2500` | 16 | 2500 | 312.5 (sc8) | 156.25 | 1.95 (5) | 0.042 / 0.010 | `167e267` |
+| `zcu216_v49_1ch_qsfp_f2_fs2457p6` | 1 | 2457.6 | 1228.8 (sc16 sc12 sc8 fc32) | 1228.8 | 1.92 (5) | 0.022 / 0.010 | `167e267` |
+| `zcu216_v49_2ch_qsfp_f2_fs2457p6` | 2 | 2457.6 | 1228.8 (sc16 sc12 sc8) | 1228.8 | 1.92 (5) | 0.044 / 0.010 | `167e267` |
+| `zcu216_v49_4ch_qsfp_f2_fs2457p6` | 4 | 2457.6 | 1228.8 (sc8) | 614.4 | 1.92 (5) | 0.032 / 0.010 | `167e267` |
+| `zcu216_v49_8ch_qsfp_f4_fs2457p6` | 8 | 2457.6 | 614.4 (sc8) | 307.2 | 1.92 (5) | 0.016 / 0.010 | `167e267` |
+| `zcu216_v49_16ch_qsfp_f8_fs2457p6` | 16 | 2457.6 | 307.2 (sc8) | 153.6 | 1.92 (5) | 0.009 / 0.010 | `167e267` |
+| `zcu216_v49_1ch_qsfp_f2_fs2400` | 1 | 2400 | 1200 (sc16 sc12 sc8 fc32) | 1200 | 1.88 (5) | 0.048 / 0.010 | `167e267` |
+| `zcu216_v49_2ch_qsfp_f2_fs2400` | 2 | 2400 | 1200 (sc16 sc12 sc8) | 1200 | 1.88 (5) | 0.001 / 0.001 | `167e267` |
+| `zcu216_v49_4ch_qsfp_f2_fs2400` | 4 | 2400 | 1200 (sc8) | 600 | 1.88 (5) | 0.008 / 0.010 | `167e267` |
+| `zcu216_v49_8ch_qsfp_f4_fs2400` | 8 | 2400 | 600 (sc8) | 300 | 1.88 (5) | 0.027 / 0.006 | `167e267` |
+| `zcu216_v49_16ch_qsfp_f8_fs2400` | 16 | 2400 | 300 (sc8) | 150 | 1.88 (5) | 0.044 / 0.010 | `167e267` |
 
 ### PYNQ 3.1, RFSoC 4x2 (Vivado 2024.1)
 
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|---|
-| `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.037 / 0.010 | `16e3ff9` |
-| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.009 / 0.008 | `16e3ff9` |
-| `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.016 / 0.011 | `16e3ff9` |
-| `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.015 / 0.010 | `16e3ff9` |
-| `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.048 / 0.007 | `16e3ff9` |
-| `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.005 / 0.010 | `16e3ff9` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.049 / 0.011 | `167e267` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.053 / 0.006 | `167e267` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.050 / 0.010 | `167e267` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.001 / 0.003 | `167e267` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.030 / 0.010 | `167e267` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.027 / 0.010 | `167e267` |
 
 ### PYNQ 3.1, ZCU208 (Vivado 2024.1)
 
