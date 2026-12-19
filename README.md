@@ -71,6 +71,15 @@ builds missed timing with the strategy in uhd-rfsoc's `builds.txt` and use
 another: ZCU216 2ch fs 2500 and 4ch fs 2457.6 Performance_ExtraTimingOpt,
 ZCU208 2ch fs 4915.2 Performance_Explore.
 
+**Shared ADC/DAC tile clock** (rows with uhd-rfsoc commit `16e3ff9`): one
+LMX2594 reference (500, 600 or 491.52 MHz) enters one DAC tile and is forwarded
+to every ADC and DAC tile, whose PLLs make fs (PG269 "PLL Reference Clock
+Forwarding"). They need the LMX2594 files of uhd-rfsoc from that commit on: an
+older daemon skips them. Rates and formats are those of the separate-clock
+builds. On a board so far: an earlier build of the RFSoC 4x2 2ch fs 5000
+design only (PYNQ 3.1). The ZCU111 (Gen1) cannot forward the clock and keeps its
+builds.
+
 ### PYNQ 2.7, ZCU216 (Vivado 2021.1)
 
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
@@ -217,12 +226,12 @@ ZCU208 2ch fs 4915.2 Performance_Explore.
 
 | build | N | fs (MS/s) | top rate (MS/s, formats) | fastest sc16 (MS/s) | lowest (MS/s, chain depth) | WNS / WHS (ns) | uhd-rfsoc commit |
 |---|---|---|---|---|---|---|---|
-| `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.049 / 0.011 | `167e267` |
-| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.053 / 0.006 | `167e267` |
-| `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.050 / 0.010 | `167e267` |
-| `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.001 / 0.003 | `167e267` |
-| `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.030 / 0.010 | `167e267` |
-| `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.027 / 0.010 | `167e267` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs5000` | 1 | 5000 | 2500 (sc16 sc12 sc8) | 2500 | 1.95 (6) | 0.037 / 0.010 | `16e3ff9` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs5000` | 2 | 5000 | 2500 (sc8) | 1250 | 1.95 (6) | 0.009 / 0.008 | `16e3ff9` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2` | 1 | 4915.2 | 2457.6 (sc16 sc12 sc8) | 2457.6 | 1.92 (6) | 0.016 / 0.011 | `16e3ff9` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2` | 2 | 4915.2 | 2457.6 (sc8) | 1228.8 | 1.92 (6) | 0.015 / 0.010 | `16e3ff9` |
+| `rfsoc4x2_v49_1ch_qsfp_f2_fs4800` | 1 | 4800 | 2400 (sc16 sc12 sc8) | 2400 | 1.88 (6) | 0.048 / 0.007 | `16e3ff9` |
+| `rfsoc4x2_v49_2ch_qsfp_f2_fs4800` | 2 | 4800 | 2400 (sc8) | 1200 | 1.88 (6) | 0.005 / 0.010 | `16e3ff9` |
 
 ### PYNQ 3.1, ZCU208 (Vivado 2024.1)
 
