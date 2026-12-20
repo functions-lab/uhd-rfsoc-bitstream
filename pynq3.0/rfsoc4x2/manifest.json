@@ -8,7 +8,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 5000.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 2500.0,
@@ -178,13 +178,13 @@
     }
    ],
    "fastest_sc16_msps": 2500.0,
-   "wns_ns": 0.005,
-   "whs_ns": 0.003,
+   "wns_ns": 0.023,
+   "whs_ns": 0.01,
    "files": {
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.bit": "3dbbc6cb8a4cc76f94da3cd7a4c5971b22bd8811d9171d73011fa9363caea5bf",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.hwh": "7ed42c6b77a91111fdc82a9394c8c9f935d2d381c8faf487d3fa05f9c0b70e6f",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.timing_summary.rpt": "bf900dd0aa3e4b4019837fd638dd0b15289c257575123a49bc1aa4681ce0f0bc",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.utilization.rpt": "04ace2d272dca10b576c6638ab022239f8c19c6a835fb8d105557d0eba07a379"
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.bit": "aca93587282c2058dc4574b2a6625c73877264567f7040b4c3553e2dd06d6b46",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.hwh": "e619fcccb967c77ddb97086f2daa4229553f5685493e9edbbeb7efb7e6f80a83",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.timing_summary.rpt": "ff9850ee1241f53aab3a1d0bae22be7a392906293dc23b128bf4bcb2ff62002e",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs5000.utilization.rpt": "a01f61806b2ff9d99d92c0c9fa8cf0a3d69a5cbe20ba2460f5572a779ef53234"
    }
   },
   {
@@ -192,7 +192,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 5000.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 2500.0,
@@ -343,13 +343,13 @@
     }
    ],
    "fastest_sc16_msps": 1250.0,
-   "wns_ns": 0.017,
-   "whs_ns": 0.006,
+   "wns_ns": 0.023,
+   "whs_ns": 0.01,
    "files": {
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.bit": "251df357fa496500f63bf7a338936ca55190e96c6ee5bf976d002703651e37c4",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.hwh": "aebab230c714a049c0560f05edeb31a309462510321b9cff4927fc5a9a0ccab4",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.timing_summary.rpt": "fcbe7cc8ddef45478ac2e918a3ccf5cba66bdccb0795783f8d80aeeef767551d",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.utilization.rpt": "dddaa242f461f271314326812ebdbd72c647a7b7e9d334b12f1dd573e5693dd9"
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.bit": "0b91f84fcc08935322b011c12a4d44b64efeeadd1a33c2268e3a3d66381d8f9c",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.hwh": "46988550cca655ac58e3337c47ef1299c6f0f6896c1c7457b2bf9b041b96c87d",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.timing_summary.rpt": "583e055aa63498d6353aa10e84213f6241317e3d95eaea58ec5873e8775d8882",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs5000.utilization.rpt": "12a233d52617f736b37f2ca684dbc24034d9f6b2d15c877566827a0baec3d0f6"
    }
   },
   {
@@ -357,7 +357,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 4915.2,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 2457.6,
@@ -527,13 +527,13 @@
     }
    ],
    "fastest_sc16_msps": 2457.6,
-   "wns_ns": 0.038,
-   "whs_ns": 0.01,
+   "wns_ns": 0.007,
+   "whs_ns": 0.009,
    "files": {
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.bit": "d605429a500ea9b07ad99cfbc56dc12fb68f21cb6fa7ed12f8e3602377f745a3",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.hwh": "0c5fe1bcae3ca24ad0cebabd6f593e2987646fcc61ed00682e974bc716eca6cb",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.timing_summary.rpt": "c2874b5bb5f9256ed08173ede3a88fc83b9fe9afd0e8a37c3ce137520e1a9cea",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.utilization.rpt": "ffad155370e2234cd6e1fe7ca5cb64284ee30263c81518d60dee22ce33712b71"
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.bit": "ff87f240528e206abd66187d1cfd7f4e6801fe51ef45b322f04c93a59fa08200",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.hwh": "1fa37a3aee9e032d9b37ed8182d07f048dae7fefeda44dcf94794918aed9a29b",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.timing_summary.rpt": "61fe8fb2ccce0f506df396b99b79c83342f8125683194cd7f83e2b6f0f83f62c",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4915p2.utilization.rpt": "6e79369c5d070a43b38052dcf0cce230f5026a389bffa9874eb1cc9e86266049"
    }
   },
   {
@@ -541,7 +541,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 4915.2,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 2457.6,
@@ -692,13 +692,13 @@
     }
    ],
    "fastest_sc16_msps": 1228.8,
-   "wns_ns": 0.0,
-   "whs_ns": 0.01,
+   "wns_ns": 0.032,
+   "whs_ns": 0.008,
    "files": {
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.bit": "6b74b06a98f38d415cf8e6e1334f9e340100a0e13938aec827d2e559ed8f7227",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.hwh": "d2a36d9893323e6d06ab86bda214c1c53dca0eebe160be2b5f64f0be98b08479",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.timing_summary.rpt": "c8217be4770b046b436bb038aaf696559b355ab90e82eb743a400fab008cf555",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.utilization.rpt": "428e6321a75ab59c9ae7b155aa6b4c30f8de9f422d66bf02e83c96e247e38635"
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.bit": "b2996d471dc6a27d4b4a8791e3e062121317c453027c6c3c8f422ce51eadffe6",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.hwh": "cf454c9e682c8ef087f732043ec9c33e1085eef5bb7ce16a280a0f2fdd495ef6",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.timing_summary.rpt": "f39696a2fac2cd16037216aeb9228bb4de49c0146747c0f1f4dfcad2a532e86e",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4915p2.utilization.rpt": "52fc8236f95275d0c1f5cb4547a3294a8108eef6cb8dc77e63b6af0c62ebd601"
    }
   },
   {
@@ -706,7 +706,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 4800.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 2400.0,
@@ -876,13 +876,13 @@
     }
    ],
    "fastest_sc16_msps": 2400.0,
-   "wns_ns": 0.026,
+   "wns_ns": 0.0,
    "whs_ns": 0.01,
    "files": {
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.bit": "ec40b32c07132e91dfb91c8050ef207e253b079d3cbff5363ccec7c0129c3112",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.hwh": "76edf7fcdcf25f1a660f0a0a5f8fcd5e5295a56366192449c379ed6033ee4687",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.timing_summary.rpt": "aa55063943c16cc7bb627f5937bd774a6a1bd836d9b5d2b177af1a5dd0755428",
-    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.utilization.rpt": "f8051e93fb76a9ccf31b1772856d2b18c38879884369f8d78033209efd47b8ed"
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.bit": "efcd39f8793818801b6c93af2c2ee4c3b958a1fca46fdeca537e386f1756ee08",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.hwh": "cbc2aeb0f26af801b27438f4f316bc4f406e9ea80a78c6441ab28556ee5ec477",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.timing_summary.rpt": "0af1c06e1f96a5c97ac9117db198dff77ec4c2b8197c206a74c6628125984036",
+    "rfsoc4x2_v49_1ch_qsfp_f2_fs4800.utilization.rpt": "c1e8ef9693161682ade8e88ef04245a0c3255c2f171b82221d7f11701650d317"
    }
   },
   {
@@ -890,7 +890,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 4800.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 2400.0,
@@ -1041,13 +1041,13 @@
     }
    ],
    "fastest_sc16_msps": 1200.0,
-   "wns_ns": 0.017,
-   "whs_ns": 0.009,
+   "wns_ns": 0.04,
+   "whs_ns": 0.01,
    "files": {
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.bit": "6f80845058b953a6629f8e57e20645905aac789b4bdb1c166a47df7cc7ac29d9",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.hwh": "390ba43dcb05aa1662c990e20cd21348f66b5842a821cf64914c4926e2fd312d",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.timing_summary.rpt": "262916a6f831fadbea92cf9893f27712872bed4439a73f44d603d5476bab038e",
-    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.utilization.rpt": "e85722403e96892abe39757461ac6f7bb9e9ae10769b87a893fb8b8c00779b15"
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.bit": "4dbe1eb703af6ccda852fa0a0d2d00ee49ca8ff46c56894238f0da6f57550446",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.hwh": "eec5f1aa79b719493025bcefe763af4c834564e1badaba4a0334ad54941da3fa",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.timing_summary.rpt": "595e3cc3882b219010528f186b6bfda9de80aae12777c5d032bff30ba51602cb",
+    "rfsoc4x2_v49_2ch_qsfp_f2_fs4800.utilization.rpt": "2a4661e1fade497e83cb20bb5c92108994840b27917aafe837d6990ed65a5bad"
    }
   }
  ]
