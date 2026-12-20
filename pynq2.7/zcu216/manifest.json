@@ -8,7 +8,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 2500.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1250.0,
@@ -170,13 +170,13 @@
     }
    ],
    "fastest_sc16_msps": 1250.0,
-   "wns_ns": 0.012,
-   "whs_ns": 0.01,
+   "wns_ns": 0.079,
+   "whs_ns": 0.011,
    "files": {
-    "zcu216_v49_1ch_qsfp_f2_fs2500.bit": "611168fc5b6213f4a6fb867d7b05af4ebdc01224fe064baac8976803a2e36c95",
-    "zcu216_v49_1ch_qsfp_f2_fs2500.hwh": "b5a3c2877ba9b93c1a5080efc6431515f87c350ffac892ab1c0177f4b81e5319",
-    "zcu216_v49_1ch_qsfp_f2_fs2500.timing_summary.rpt": "68a3e0b2e49615be3fc2b0dcace766b27e7c5457623e4a1fe055e1af99458b69",
-    "zcu216_v49_1ch_qsfp_f2_fs2500.utilization.rpt": "5f6547f33633ae6a5db3b3c4e24f5fcf87f8daf0c5d9430ff4a36bd7dde506c0"
+    "zcu216_v49_1ch_qsfp_f2_fs2500.bit": "db2a0ba7cd1c3fa96f9ceaf65a0dc39d3aff45d0e72b13306c8c111e0c8690ef",
+    "zcu216_v49_1ch_qsfp_f2_fs2500.hwh": "be7a4179937d19889c77a60bc5914296524b2a9de4544632bb50f1e968c4d183",
+    "zcu216_v49_1ch_qsfp_f2_fs2500.timing_summary.rpt": "41e73b241b3ee44583f9d1106ff3a2d29aa0634070b9a449cc72784726f94a72",
+    "zcu216_v49_1ch_qsfp_f2_fs2500.utilization.rpt": "9d8fe4214102fb1e9a8e706580998dc234d6612df0bd7c1e88ee1173ffe6d19a"
    }
   },
   {
@@ -184,7 +184,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 2500.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1250.0,
@@ -344,13 +344,13 @@
     }
    ],
    "fastest_sc16_msps": 1250.0,
-   "wns_ns": 0.035,
+   "wns_ns": 0.001,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_2ch_qsfp_f2_fs2500.bit": "8e94287918b412ec8a7ec9ac6d3cce49c25a43c9d796e822901322813325c80c",
-    "zcu216_v49_2ch_qsfp_f2_fs2500.hwh": "2af2ba11586496365525147974bd9559ae29dbe70e54099c8d64effb0e94127c",
-    "zcu216_v49_2ch_qsfp_f2_fs2500.timing_summary.rpt": "5d86a6aab4af5cc2d634516f34d52d510a9f65622f7dcffb1f2aed0ad171e260",
-    "zcu216_v49_2ch_qsfp_f2_fs2500.utilization.rpt": "11c7c368c03c5eef1553674536036292e7d5431f7e557fbc5eab94199b11aa08"
+    "zcu216_v49_2ch_qsfp_f2_fs2500.bit": "ea20d93e33ea5981057c3ad416255cc53ed1167adcb4db280f529aeb56d66dba",
+    "zcu216_v49_2ch_qsfp_f2_fs2500.hwh": "94e4f3717f90b476f8cbb3bf816a6a72d0736f5fd245f2cbdc675afd72e89840",
+    "zcu216_v49_2ch_qsfp_f2_fs2500.timing_summary.rpt": "527182e66b43f8754fce68ce885e59b51a04283a6f31055bdb8865d1383c6633",
+    "zcu216_v49_2ch_qsfp_f2_fs2500.utilization.rpt": "ac9fa2947cdd198827371deecce29c6512ab550ae69c388c9bfd0ac80cc6f701"
    }
   },
   {
@@ -358,7 +358,7 @@
    "channels": 4,
    "factor": 2,
    "fs_msps": 2500.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1250.0,
@@ -500,13 +500,13 @@
     }
    ],
    "fastest_sc16_msps": 625.0,
-   "wns_ns": 0.038,
+   "wns_ns": 0.035,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_4ch_qsfp_f2_fs2500.bit": "66d9e480b10a0e01e51351616253522d90507416916ad84cb200cdf1fdf25999",
-    "zcu216_v49_4ch_qsfp_f2_fs2500.hwh": "e8c249692781b8dacdc341192ed49fa8732428219ef1e65a357f20a389f80492",
-    "zcu216_v49_4ch_qsfp_f2_fs2500.timing_summary.rpt": "b9d59bcf0f59a450428464e6b7288746c61a460096046b5dcfa3bde58c13e565",
-    "zcu216_v49_4ch_qsfp_f2_fs2500.utilization.rpt": "374ac33e46f29bf0e48501ebce700c59063dfe7cb2f86b3cba8dd3e113d28143"
+    "zcu216_v49_4ch_qsfp_f2_fs2500.bit": "8ba531ba94334088b29ee18411d20cab976ca4150f3788d57d220fcaa16a3f22",
+    "zcu216_v49_4ch_qsfp_f2_fs2500.hwh": "577f8e0c1f75c8b58c0a4f56f265c7a1056143f0efdf223b934e5c758483ca9f",
+    "zcu216_v49_4ch_qsfp_f2_fs2500.timing_summary.rpt": "4e32ceb66ae22b835f3412ca0233e2128460ae39b480f6563b67776ef934a46e",
+    "zcu216_v49_4ch_qsfp_f2_fs2500.utilization.rpt": "dd2bac7cd0849c47bb34640363d46f53b6f70ec6e55cb627cefdbc4bef47040d"
    }
   },
   {
@@ -514,7 +514,7 @@
    "channels": 8,
    "factor": 4,
    "fs_msps": 2500.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 625.0,
@@ -639,13 +639,13 @@
     }
    ],
    "fastest_sc16_msps": 312.5,
-   "wns_ns": 0.037,
-   "whs_ns": 0.01,
+   "wns_ns": 0.016,
+   "whs_ns": 0.006,
    "files": {
-    "zcu216_v49_8ch_qsfp_f4_fs2500.bit": "677ab43826e6b20ab87647ef9bd756f58e0f1840f40931eed2c822bcd066e692",
-    "zcu216_v49_8ch_qsfp_f4_fs2500.hwh": "afaaee53530a60d63535b151ba87f9b22dbb38eb61b82d15a04ef62bb0785d4c",
-    "zcu216_v49_8ch_qsfp_f4_fs2500.timing_summary.rpt": "3db00a5e6823b484186b2813eb6f425cb5a944ba8f609fb734ab4f1b22075c87",
-    "zcu216_v49_8ch_qsfp_f4_fs2500.utilization.rpt": "1bdc3ff82082c81a5a6c53c6b14b4af141a4b9371cc54b07c1fb80068b584867"
+    "zcu216_v49_8ch_qsfp_f4_fs2500.bit": "be14673acf94a772f014e2144e3c1afd93323f0cdf3014f698fb5d94ce621e6e",
+    "zcu216_v49_8ch_qsfp_f4_fs2500.hwh": "505aa19e1a16a4f9e2ab77e84683015e6166a4d4aafc98e58f808347515c1db1",
+    "zcu216_v49_8ch_qsfp_f4_fs2500.timing_summary.rpt": "f387e837f74f665a9d049199b9c5a9012ffce7358c0642df6b95f6e2e3932f2c",
+    "zcu216_v49_8ch_qsfp_f4_fs2500.utilization.rpt": "d0a33d6551bada9e1a8ea00b79f6d372a69acee4b8ec767a7ae827429757612b"
    }
   },
   {
@@ -653,7 +653,7 @@
    "channels": 16,
    "factor": 8,
    "fs_msps": 2500.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 312.5,
@@ -754,13 +754,13 @@
     }
    ],
    "fastest_sc16_msps": 156.25,
-   "wns_ns": 0.038,
+   "wns_ns": 0.006,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_16ch_qsfp_f8_fs2500.bit": "570d18fd5bc90ec7edeeaa045ebf1cf8fbeb78945eb9b48333643e41ab769a40",
-    "zcu216_v49_16ch_qsfp_f8_fs2500.hwh": "babc301b5141b1a0cf08fe74560e9c3075e61b5e160514a4471dc83daa76a4a2",
-    "zcu216_v49_16ch_qsfp_f8_fs2500.timing_summary.rpt": "6f3498f7e9ec79b1a35494142567b03c88ae881c7ac436fb1c42a13df93af6d7",
-    "zcu216_v49_16ch_qsfp_f8_fs2500.utilization.rpt": "7ebd6d9403a7b5b594dde32330375a2c9ed3d4d882fff75eed093c32e92e9f57"
+    "zcu216_v49_16ch_qsfp_f8_fs2500.bit": "30f3217e9e303adb9d21bc867c5adaf3cedc42cde5d52384ccda547af246ccd3",
+    "zcu216_v49_16ch_qsfp_f8_fs2500.hwh": "4fb7d2247340784fa8c5d5e804913d260f79f8156838a7f51841afa3e0da2e0e",
+    "zcu216_v49_16ch_qsfp_f8_fs2500.timing_summary.rpt": "baf031376d9c755fc41182eaac493429b6ba306aaeb54b008aaaf36efb4a5ee6",
+    "zcu216_v49_16ch_qsfp_f8_fs2500.utilization.rpt": "18c2e3c2ee555645f81620a8377a1bc3ee3a4da54ed603c8e04bb7afb0a282f3"
    }
   },
   {
@@ -768,7 +768,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 2457.6,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1228.8,
@@ -930,13 +930,13 @@
     }
    ],
    "fastest_sc16_msps": 1228.8,
-   "wns_ns": 0.045,
+   "wns_ns": 0.021,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_1ch_qsfp_f2_fs2457p6.bit": "fe397faaed9578f6a4c95af91967027666faa7ea96e64e0c94b0e911873d40a4",
-    "zcu216_v49_1ch_qsfp_f2_fs2457p6.hwh": "f6379afdcf4b61bc8ce9265d6bc10679b43eb519baaa7b05cb9e61995ee1701e",
-    "zcu216_v49_1ch_qsfp_f2_fs2457p6.timing_summary.rpt": "4be83f488234139b52b3c6057f7b8e4588ffd9f933457ca98692e0e43bc6e1da",
-    "zcu216_v49_1ch_qsfp_f2_fs2457p6.utilization.rpt": "4b122c11226ece629bb1896a56db75a7bdd6d7c4f7162dfe0e776f2c85222965"
+    "zcu216_v49_1ch_qsfp_f2_fs2457p6.bit": "e4b3ffc7fe949287d9cc1128c2ea59a00272fbdb1b04448a232157c8a42a5cdc",
+    "zcu216_v49_1ch_qsfp_f2_fs2457p6.hwh": "d28e119c9f060688bd639030ae0bfae2000d1a465a69a53bf092adb074d7a7fd",
+    "zcu216_v49_1ch_qsfp_f2_fs2457p6.timing_summary.rpt": "d8cce937469cb4e531c9228d8234ca4e5ec0399ca4457aae8ff3ec5a4ccfbfa4",
+    "zcu216_v49_1ch_qsfp_f2_fs2457p6.utilization.rpt": "3c4dbde2bd30f53e0963323a9deedd9a8c6b40dead5c5e8b96a35dbd8f87c5bd"
    }
   },
   {
@@ -944,7 +944,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 2457.6,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1228.8,
@@ -1104,13 +1104,13 @@
     }
    ],
    "fastest_sc16_msps": 1228.8,
-   "wns_ns": 0.066,
+   "wns_ns": 0.052,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_2ch_qsfp_f2_fs2457p6.bit": "e12a57670f01c4ce61ffa7caeea43a223c707355bed20555e67a403acc169931",
-    "zcu216_v49_2ch_qsfp_f2_fs2457p6.hwh": "bbba245b478442200702f3388d30278ecd1d8bdadc0c77868578b865fe230cdd",
-    "zcu216_v49_2ch_qsfp_f2_fs2457p6.timing_summary.rpt": "04c3d673b529702d70a7073255ed1e8008f0234cccf53e21d76e81eaa9f8c2ee",
-    "zcu216_v49_2ch_qsfp_f2_fs2457p6.utilization.rpt": "97ae437a310ae5a43c2180601e404db4d596ad3858e78050393ed995e8ba88fe"
+    "zcu216_v49_2ch_qsfp_f2_fs2457p6.bit": "151f43ec4b28b7f22d8d3741c940f72b9f1edbae61181764b097215e01f394cb",
+    "zcu216_v49_2ch_qsfp_f2_fs2457p6.hwh": "8b199f079b5f2d7d907665d956ae5babb6a82c89950760b3cce7fce73f525428",
+    "zcu216_v49_2ch_qsfp_f2_fs2457p6.timing_summary.rpt": "3e1f52af4e10fde8d11b45a644c554915f49680987de959d51b4d44fec567968",
+    "zcu216_v49_2ch_qsfp_f2_fs2457p6.utilization.rpt": "b22ad4d8ebad93258444eeb1f25863e7a775f41eafef17082eac46af0592cffd"
    }
   },
   {
@@ -1118,7 +1118,7 @@
    "channels": 4,
    "factor": 2,
    "fs_msps": 2457.6,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1228.8,
@@ -1260,13 +1260,13 @@
     }
    ],
    "fastest_sc16_msps": 614.4,
-   "wns_ns": 0.056,
-   "whs_ns": 0.01,
+   "wns_ns": 0.051,
+   "whs_ns": 0.011,
    "files": {
-    "zcu216_v49_4ch_qsfp_f2_fs2457p6.bit": "a9a1c65a25b2bd4ffdb20acbc2d126124b16ae66fb657cbd16a81f05460d7a37",
-    "zcu216_v49_4ch_qsfp_f2_fs2457p6.hwh": "4715f81c0352b2a1800682df420e51e56f5ceb383b8dc3ffe8d8479ee0086db5",
-    "zcu216_v49_4ch_qsfp_f2_fs2457p6.timing_summary.rpt": "cb08545f65186f43b7244c43f38f0eb6e15c90e2af8f4f8989ce15780844e567",
-    "zcu216_v49_4ch_qsfp_f2_fs2457p6.utilization.rpt": "6ddb95890285b1c737d905fb1009ae567a59b84720374c6dccdba94b21c6dcdc"
+    "zcu216_v49_4ch_qsfp_f2_fs2457p6.bit": "1f903842d497f6105bb0373a0ba46d88f1e75b7d9ff694e7e1d1aebaa3141a31",
+    "zcu216_v49_4ch_qsfp_f2_fs2457p6.hwh": "05e492bba1d3cb12cf6c162be7fd46977603d50b828b57a44a7836dfe8ee3438",
+    "zcu216_v49_4ch_qsfp_f2_fs2457p6.timing_summary.rpt": "ff18f76d8c5b19e47fde414958f7f924ba58c80e3726964ae124f674e91a3ef7",
+    "zcu216_v49_4ch_qsfp_f2_fs2457p6.utilization.rpt": "90f6acfe5a9bb6fa517a314adb3ee26d80344edcf62f3ea37a6ed89bf260ef4a"
    }
   },
   {
@@ -1274,7 +1274,7 @@
    "channels": 8,
    "factor": 4,
    "fs_msps": 2457.6,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 614.4,
@@ -1399,13 +1399,13 @@
     }
    ],
    "fastest_sc16_msps": 307.2,
-   "wns_ns": 0.036,
+   "wns_ns": 0.001,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_8ch_qsfp_f4_fs2457p6.bit": "868c88cd5d0dcbcf62d43a75605cff7faf4087b8693b2766878a955a1909aacf",
-    "zcu216_v49_8ch_qsfp_f4_fs2457p6.hwh": "befff772d9e77860ea11b3510a89f0dfe3b06b74e00d7bb49f699ff59c4ccff0",
-    "zcu216_v49_8ch_qsfp_f4_fs2457p6.timing_summary.rpt": "454ed214516d5050c65382db6f84192bcdfb1aacc36dbb15966bf797072c5839",
-    "zcu216_v49_8ch_qsfp_f4_fs2457p6.utilization.rpt": "3349a2e3f374548ecafc5fdc546d9b4340a7853de9c35fa338beb33cc19db917"
+    "zcu216_v49_8ch_qsfp_f4_fs2457p6.bit": "f66016edac63bdfb66b3fe786a202c625bb2064557377e6548a7fe9802285f74",
+    "zcu216_v49_8ch_qsfp_f4_fs2457p6.hwh": "50947c25189475d1b52da1c2b5e0bb861aea90f6e7d09036ae01fe99e27086ad",
+    "zcu216_v49_8ch_qsfp_f4_fs2457p6.timing_summary.rpt": "66059ed0ae741893cfb468ea14c31266223ffdc69d70daaf6c21b77569e7efc0",
+    "zcu216_v49_8ch_qsfp_f4_fs2457p6.utilization.rpt": "0a25159610462dcb8a47378d316219a90e4ca84cd38e98b02d94c53287b6341d"
    }
   },
   {
@@ -1413,7 +1413,7 @@
    "channels": 16,
    "factor": 8,
    "fs_msps": 2457.6,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 307.2,
@@ -1514,13 +1514,13 @@
     }
    ],
    "fastest_sc16_msps": 153.6,
-   "wns_ns": 0.028,
+   "wns_ns": 0.002,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_16ch_qsfp_f8_fs2457p6.bit": "87a91c30ae4aafb9c5bfbde31e95cf6d57a520c8f3bf82f9578e8b5d238553e9",
-    "zcu216_v49_16ch_qsfp_f8_fs2457p6.hwh": "dc124cbf06e00c1ee3cfbf64fb361e7c044b2e5a74e9e7a79f3acc66de5ecc62",
-    "zcu216_v49_16ch_qsfp_f8_fs2457p6.timing_summary.rpt": "9c11a74c7a48dd7c6fc325b48bd63ed8c41f4ea7dc84ffea438c580926bc569c",
-    "zcu216_v49_16ch_qsfp_f8_fs2457p6.utilization.rpt": "990ab7fbf1f7661925717040d62d7abe307231c24d24a5e80a3922e2e165ca91"
+    "zcu216_v49_16ch_qsfp_f8_fs2457p6.bit": "48fefa90f4e3d4be1b945f2bab9f6a857696de67002d5867994934aaca74bf77",
+    "zcu216_v49_16ch_qsfp_f8_fs2457p6.hwh": "2d76afa9199cced2b8527c234023433fb51ad64bbad4f51bd450df69912d773d",
+    "zcu216_v49_16ch_qsfp_f8_fs2457p6.timing_summary.rpt": "e8a96b2478a327608ca8f0a5331cd60fc8fa1d448cefaf40cc60d1afcec3892f",
+    "zcu216_v49_16ch_qsfp_f8_fs2457p6.utilization.rpt": "25e238b079c546ceba697129bfe4a08392c2805d75e0c07975dfa889de1d095b"
    }
   },
   {
@@ -1528,7 +1528,7 @@
    "channels": 1,
    "factor": 2,
    "fs_msps": 2400.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1200.0,
@@ -1690,13 +1690,13 @@
     }
    ],
    "fastest_sc16_msps": 1200.0,
-   "wns_ns": 0.008,
+   "wns_ns": 0.049,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_1ch_qsfp_f2_fs2400.bit": "95b9aa9e07ad7297734392bd43bf5a9cbe6050de83ba83ab724cfc3deb2958c4",
-    "zcu216_v49_1ch_qsfp_f2_fs2400.hwh": "999fdc5a542e4186f7da167868c8196663465ce43cbd08e333918adfcf5f094d",
-    "zcu216_v49_1ch_qsfp_f2_fs2400.timing_summary.rpt": "43c886b0a4be1386230a8455944c1024fb4ea928cd9eb0b4dbaa5c27a9f688e4",
-    "zcu216_v49_1ch_qsfp_f2_fs2400.utilization.rpt": "b6bfdbd2368380b59fa31db7e0034137d753a508a2ff2826065e669eabc55ede"
+    "zcu216_v49_1ch_qsfp_f2_fs2400.bit": "d4d9fbc628f4418bffa36d002001df09e3dbe28140ab38272016f3400d8b9bfa",
+    "zcu216_v49_1ch_qsfp_f2_fs2400.hwh": "1fcd363704068b4998182e8482fbb2b629a008e1cf56aa0033e88e0d010235ef",
+    "zcu216_v49_1ch_qsfp_f2_fs2400.timing_summary.rpt": "a7c51560ce4b06eb597400dfe199b780e0add01691fe21b0d5789d0d387aaf6b",
+    "zcu216_v49_1ch_qsfp_f2_fs2400.utilization.rpt": "33b43f5fd26bb76cb19eaa1cbc3eb59c2ffca381313ca4aad2f78bcf31028edc"
    }
   },
   {
@@ -1704,7 +1704,7 @@
    "channels": 2,
    "factor": 2,
    "fs_msps": 2400.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1200.0,
@@ -1864,13 +1864,13 @@
     }
    ],
    "fastest_sc16_msps": 1200.0,
-   "wns_ns": 0.018,
+   "wns_ns": 0.036,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_2ch_qsfp_f2_fs2400.bit": "ecfa1a2333e5a578546bbd59559268768412831b58b094637ad727a2dde32b20",
-    "zcu216_v49_2ch_qsfp_f2_fs2400.hwh": "d0c74e44d97147b2f454934e0cddaf0cb4f790cae35d226251b4d9e4fe300a65",
-    "zcu216_v49_2ch_qsfp_f2_fs2400.timing_summary.rpt": "06005b6b8ad63402a7a943340d9b52bbab7bbabe77de357eb8027685d5830187",
-    "zcu216_v49_2ch_qsfp_f2_fs2400.utilization.rpt": "cb3acac5a107a083c76910cfe4ca6d7b3c126f0eaae6cdf908fc4ac0e695ad60"
+    "zcu216_v49_2ch_qsfp_f2_fs2400.bit": "9b4fec5983194f99337e685f20d64f8f27c8111d46acc4865d6a2faa283d1bd6",
+    "zcu216_v49_2ch_qsfp_f2_fs2400.hwh": "7dce122dda60310fc91691e221c4835bc436e693d06ab0ef9769168e69a80ea4",
+    "zcu216_v49_2ch_qsfp_f2_fs2400.timing_summary.rpt": "990e8c4dde4f942e3a24bb397fb6fea06e5d230db88e52f359d646416dc809df",
+    "zcu216_v49_2ch_qsfp_f2_fs2400.utilization.rpt": "1126fa1e12d7ce024f962ab4ee92b4a8fbbfb4bbed2b1c305eb1015141101b4f"
    }
   },
   {
@@ -1878,7 +1878,7 @@
    "channels": 4,
    "factor": 2,
    "fs_msps": 2400.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 1200.0,
@@ -2020,13 +2020,13 @@
     }
    ],
    "fastest_sc16_msps": 600.0,
-   "wns_ns": 0.008,
+   "wns_ns": 0.036,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_4ch_qsfp_f2_fs2400.bit": "7410fd9238d2035d0284ae822991c61b62fbd212c83a0e4035a0390e3335233a",
-    "zcu216_v49_4ch_qsfp_f2_fs2400.hwh": "01e94f237baa41f8b9346fec1da343cfc57688233958f21bbab4e39c41bb4b52",
-    "zcu216_v49_4ch_qsfp_f2_fs2400.timing_summary.rpt": "cb6958d1ce39245bf4f93fa8e0c5141d820b6b0c08d9955ee39edc282f374a50",
-    "zcu216_v49_4ch_qsfp_f2_fs2400.utilization.rpt": "a91f26ece5b7c3d412a82e8d8f6e743254f3b3fb7faf8d60b1921a411e76a2e9"
+    "zcu216_v49_4ch_qsfp_f2_fs2400.bit": "5f66271bcb3a4e63abe7a4b89a8f88bd56b97d8932e73d1c6cb63ec85bc9415f",
+    "zcu216_v49_4ch_qsfp_f2_fs2400.hwh": "63cdb4bf994496bd7c89f909b624987dcdcba4a8c8ee3bac7551aee456f8d34b",
+    "zcu216_v49_4ch_qsfp_f2_fs2400.timing_summary.rpt": "b3e3b9eabcd6bcbd6087e6021b56305f83a6fad24f6df439d7a30e8a5b56313a",
+    "zcu216_v49_4ch_qsfp_f2_fs2400.utilization.rpt": "feaea64bb69d9af933e5222cc820d9ef19d9feabb1656156d7d601d63ae34b4f"
    }
   },
   {
@@ -2034,7 +2034,7 @@
    "channels": 8,
    "factor": 4,
    "fs_msps": 2400.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 600.0,
@@ -2159,13 +2159,13 @@
     }
    ],
    "fastest_sc16_msps": 300.0,
-   "wns_ns": 0.021,
+   "wns_ns": 0.047,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_8ch_qsfp_f4_fs2400.bit": "25d0678fc6d49a148994fa7ee89d522ae89b5ba9693ce7c1b9a92252faebc55a",
-    "zcu216_v49_8ch_qsfp_f4_fs2400.hwh": "9ea919748204c58f81225f84704a75d3c8da82524d4036f9a6a75d0d77718581",
-    "zcu216_v49_8ch_qsfp_f4_fs2400.timing_summary.rpt": "c92f3ae11f40138f37d49deb1f5708df65bd872bfccd504075dfabd579fd8043",
-    "zcu216_v49_8ch_qsfp_f4_fs2400.utilization.rpt": "d11cc74989802287993d568e9202421764cf26ded97c1bcaa85f0540191ac473"
+    "zcu216_v49_8ch_qsfp_f4_fs2400.bit": "28503aff7b05d70ca5ff54187afae47e54d1ee7eb7a501a5ac9169b663b8839c",
+    "zcu216_v49_8ch_qsfp_f4_fs2400.hwh": "44cf947b532bf23ddeceeab8472cb9d7d679705f2217119c676f3593c067170c",
+    "zcu216_v49_8ch_qsfp_f4_fs2400.timing_summary.rpt": "cf4c0fce4b5ff2cf1daacb18ff6e4d349bc04f4a19c1fea087e53c6abdc7042d",
+    "zcu216_v49_8ch_qsfp_f4_fs2400.utilization.rpt": "2c7ce483a08f2717e97e6af421a33afeda89659fe7fb057859eeb816bbf9c472"
    }
   },
   {
@@ -2173,7 +2173,7 @@
    "channels": 16,
    "factor": 8,
    "fs_msps": 2400.0,
-   "commit": "167e2671851d82b4dbf94f2d582895d26583e206",
+   "commit": "16e3ff97e73b97181ab4b50d6ace11ad1d3a80c5",
    "rates": [
     {
      "msps": 300.0,
@@ -2274,13 +2274,13 @@
     }
    ],
    "fastest_sc16_msps": 150.0,
-   "wns_ns": 0.044,
+   "wns_ns": 0.009,
    "whs_ns": 0.01,
    "files": {
-    "zcu216_v49_16ch_qsfp_f8_fs2400.bit": "b928d2caf03652ddbe0334e750145e0ff03282d17bd22e0f6816d14219ff9704",
-    "zcu216_v49_16ch_qsfp_f8_fs2400.hwh": "c62447a7bb54e1ee4919e41bf2f67dc1c7485d0044507324b0ad9314d90deaf5",
-    "zcu216_v49_16ch_qsfp_f8_fs2400.timing_summary.rpt": "6b3ebe809dd3fbba04d4de1289c53f19cd652e57fec9f6d678f5f900e45629f1",
-    "zcu216_v49_16ch_qsfp_f8_fs2400.utilization.rpt": "d0ec27ebd439f10a431c663a0cf4b9f291bb45c7df561eb90ef4c86b48d67f4b"
+    "zcu216_v49_16ch_qsfp_f8_fs2400.bit": "940ef3daadb777692294ad03469646d70e396dd921f54fd1e1f828592c732e06",
+    "zcu216_v49_16ch_qsfp_f8_fs2400.hwh": "7cf69f1bad2e3ca6f14d1fe511afaf9dbbacef2068518ba4258c9006fdac5c30",
+    "zcu216_v49_16ch_qsfp_f8_fs2400.timing_summary.rpt": "489e7b0f1608eb1dbe26f37b81bac13f7e3e31fa65d27bbdcb6e602dc13a48e1",
+    "zcu216_v49_16ch_qsfp_f8_fs2400.utilization.rpt": "4ab316c7ed773c3904e8d3ed387641a52dc83aed19621220a263a7364748b8ea"
    }
   }
  ]
